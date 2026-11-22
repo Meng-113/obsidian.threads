@@ -1,0 +1,78 @@
+name: Deploy Obsidian Threads CI/CD
+
+# Trigger deployment when code is pushed to main
+on:
+  push:
+    branches: [main]
+
+  # Allow manual deployment from GitHub Actions
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Prevent overlapping deployments
+concurrency:
+  group: obsidian-threads-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy Website to Vultr
+
+    if: github.ref == 'refs/heads/main'
+
+    # GitHub-hosted Ubuntu runner
+    runs-on: ubuntu-latest
+
+    # GitHub Environment
+    environment:
+      name: production
+      url: http://139.180.153.97:81/
+
+    steps:
+      # Step 1: Download source code
+      - name: Checkout Repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+
+      # Step 2: Configure SSH and deploy the website
+      - name: Deploy Static Website via SSH
+        shell: bash
+
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          KNOWN_HOSTS: ${{ secrets.KNOWN_HOSTS }}
+
+        run: |
+          set -euo pipefail
+
+          # Verify that the required secrets exist
+          : "${SSH_PRIVATE_KEY:?SSH_PRIVATE_KEY secret is missing}"
+          : "${KNOWN_HOSTS:?KNOWN_HOSTS secret is missing}"
+
+          # Create a secure SSH directory
+          umask 077
+          key_dir=$(mktemp -d "${RUNNER_TEMP}/obsidian-ssh.XXXXXXXX")
+
+          # Remove temporary SSH files after execution
+          trap 'rm -rf -- "$key_dir"' EXIT
+
+          # Write the SSH private key
+          printf '%s\n' "$SSH_PRIVATE_KEY" > "$key_dir/key"
+
+          # Write the verified SSH host key
+          printf '%s\n' "$KNOWN_HOSTS" > "$key_dir/known_hosts"
+
+          # Restrict file permissions
+          chmod 600 "$key_dir/key"
+          chmod 600 "$key_dir/known_hosts"
+
+          # Remove key contents from shell variables
+          unset SSH_PRIVATE_KEY KNOWN_HOSTS
+
+          # Execute the deployment script
+          pwsh -NoProfile -File ./deploy.ps1 \
+            -IdentityFile "$key_dir/key" \
+            -KnownHostsFile "$key_dir/known_hosts"
