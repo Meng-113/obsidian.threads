@@ -1,4 +1,4 @@
-<!-- ...existing code... -->
+
 <!DOCTYPE html>
 <html lang="km">
   <head>
@@ -6,18 +6,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Koulen&family=Siemreap&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Koulen&amp;family=Siemreap&amp;display=swap"
       rel="stylesheet"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Expanded+One&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Special+Gothic+Expanded+One&amp;family=Zalando+Sans:ital,wght@0,200..900;1,200..900&amp;display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-    />
-    <link rel="stylesheet" href="/style-home-kh.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Obsidian Threads</title>
     <link
@@ -25,854 +20,340 @@
       type="image/x-icon"
       href="https://i.pinimg.com/736x/10/3a/4c/103a4c3c2e365f5500df458c5edfeabf.jpg"
     />
+    <link rel="stylesheet" href="../assets/css/storefront.css" />
+    <script type="module" src="../assets/js/storefront.js"></script>
+    <link rel="stylesheet" href="../assets/css/luxury.css" />
+    <link rel="stylesheet" href="../assets/css/footer.css" />
   </head>
-  <body>
-    <a name="up"></a>
+  <body id="top">
     <div class="button-up">
-      <a href="#up"
-        ><img
-          src="https://cdn-icons-png.flaticon.com/512/271/271239.png"
-          alt=""
-          title="ទៅ​កាន់​កំពូល"
-          style="width: 40px; height: 40px"
-      /></a>
+      <a href="#top" aria-label="Back to top">↑</a>
     </div>
-    <!-- Navbar -->
-    <div class="navbar">
-      <div class="brand">
-        <img
-          src="https://i.pinimg.com/736x/10/3a/4c/103a4c3c2e365f5500df458c5edfeabf.jpg"
-          alt="Logo"
-        />
-      </div>
-      <div class="navbar-items">
+    <header class="navbar">
+      <a class="brand storefront-brand" href="../category/index-kh.html" aria-label="Obsidian Threads">
+        <img class="brand-logo" src="https://i.pinimg.com/736x/10/3a/4c/103a4c3c2e365f5500df458c5edfeabf.jpg" alt="" width="52" height="52" />
+      </a>
+      <nav class="navbar-items" aria-label="Main navigation">
         <ul>
           <li>
-            <a
-              href="/category/index-kh.html"
-              style="color: black; font-weight: 600"
-              >ទំព័រដើម</a
-            >
+            <a href="../category/index-kh.html">ទំព័រដើម</a>
           </li>
           <li>
-            <a class="sidebarTrigger" data-bs-target="#clothesSidebar" href="#">
-              សម្លៀកបំពាក់
-            </a>
+            <a href="../category/clothing.html">សម្លៀកបំពាក់</a>
           </li>
           <li>
-            <a
-              class="sidebarTrigger"
-              data-bs-target="#accessoriesSidebar"
-              href="/category/accessories.html"
-            >
-              គ្រឿងបន្លាស់
-            </a>
+            <a href="../category/accessories.html">គ្រឿងបន្លាស់</a>
           </li>
           <li>
-            <a class="sidebarTrigger" data-bs-target="#shoesSidebar" href="#">
-              ស្បែកជើង
-            </a>
+            <a href="../category/shoes.html">ស្បែកជើង</a>
           </li>
         </ul>
-      </div>
+      </nav>
       <div class="icon">
-        <a href="/category/contact.html"
-          ><img src="/image/contact.png" alt=""
+        <a href="../category/contact.html" class="contact-link" aria-label="ទំនាក់ទំនង"
+          ><img src="../image/contact.png" alt=""
         /></a>
-        <a href="/category/index-kh.html" class="icon-flag"
-          ><img src="https://translate-kh-en.vercel.app/kh.jpg" alt=""
-        /></a>
-        <a href="/index.html" class="icon-flag"
-          ><img src="https://translate-kh-en.vercel.app/en.jpg" alt=""
-        /></a>
-        <a
-          class="sidebarTrigger"
-          data-bs-target="#buttonSidebar"
-          href="#"
-          id="menu-btn"
-        >
-          ☰
-        </a>
+         <details class="language-switcher">
+          <summary aria-label="ភាសា៖ ភាសាខ្មែរ">
+            <span class="language-name">ភាសាខ្មែរ</span>
+            <span class="language-code" aria-hidden="true">KM</span>
+          </summary>
+          <ul class="language-options">
+            <li><a href="../index.html" lang="en" hreflang="en"><span>English</span><span class="option-code" aria-hidden="true">EN</span></a></li>
+            <li><a href="../category/index-kh.html" lang="km" hreflang="km" aria-current="true"><span>ភាសាខ្មែរ</span><span class="option-code" aria-hidden="true">KM</span></a></li>
+          </ul>
+        </details>
+        <button id="menu-btn" type="button" hidden>☰</button>
       </div>
-    </div>
+    </header>
 
-    <div
-      id="carouselExampleAutoplaying"
-      class="carousel slide"
-      data-bs-ride="carousel"
-      style="width: 100%; height: auto"
-    >
-      <div class="carousel-inner">
-        <div class="carousel-item active" id="carousel-item">
-          <img
-            src="https://static.zara.net/assets/public/28a2/002d/d6ac45b180a5/433588778614/image-web-1d8b0654-b0f0-4d3c-a344-30aaf1badca5-default/image-web-1d8b0654-b0f0-4d3c-a344-30aaf1badca5-default.jpg?ts=1759825022909&w=2732"
-            class="d-block w-100"
-            alt="..."
-          />
-          <!-- Slide 1 -->
-          <div class="carousel-caption d-none d-md-block" id="carousel-caption">
+    <main>
+      <section class="editorial-hero" aria-label="ការប្រមូល">
+        <article class="editorial-slide" id="editorial-slide-1">
+          <div class="editorial-copy">
+            <p class="editorial-label">ស្ទីលសម្រាប់រាល់ថ្ងៃ</p>
             <h1>ស្វែងរកស្ទីលរបស់អ្នក</h1>
-            <p>
-              ស្វែងយកទំនេីបម៉ូតថ្មីៗ ស្បែកជើង និងគ្រឿងបន្លាស់សម្រាប់គ្រប់ឱកាស។
+            <p class="editorial-description">សម្លៀកបំពាក់សម្រាប់គ្រប់ឱកាស។</p>
+            <a class="shop-button" href="../category/clothing.html">មើលសម្លៀកបំពាក់</a>
+          </div>
+          <div class="editorial-media">
+            <img src="https://static.zara.net/assets/public/28a2/002d/d6ac45b180a5/433588778614/image-web-1d8b0654-b0f0-4d3c-a344-30aaf1badca5-default/image-web-1d8b0654-b0f0-4d3c-a344-30aaf1badca5-default.jpg?ts=1759825022909&amp;w=2732" alt="" fetchpriority="high" />
+          </div>
+        </article>
+        <article class="editorial-slide" hidden id="editorial-slide-2">
+          <div class="editorial-copy">
+            <p class="editorial-label">ស្បែកជើង</p>
+            <h2>ជំហានបន្ទាប់</h2>
+            <p class="editorial-description">ស្វែងរកស្បែកជើងដែលសមនឹងស្ទីលរបស់អ្នក។</p>
+            <a class="shop-button" href="../category/shoes.html">មើលស្បែកជើង</a>
+          </div>
+          <div class="editorial-media">
+            <img src="https://static.zara.net/assets/public/744d/9d2e/717c44128e31/ba9ddbab6546/12600620800-e2/12600620800-e2.jpg?ts=1746518599245&amp;w=1500" alt="" loading="lazy" />
+          </div>
+        </article>
+        <article class="editorial-slide" hidden id="editorial-slide-3">
+          <div class="editorial-copy">
+            <p class="editorial-label">គ្រឿងបន្លាស់</p>
+            <h2>បន្ថែមស្ទីលរបស់អ្នក</h2>
+            <p class="editorial-description">ស្វែងរកគ្រឿងបន្លាស់សម្រាប់រាល់ថ្ងៃ។</p>
+            <a class="shop-button" href="../category/accessories.html">មើលគ្រឿងបន្លាស់</a>
+          </div>
+          <div class="editorial-media">
+            <img src="https://static.zara.net/assets/public/c8b1/6d6a/25a04665bd41/4a357cabbc7d/02750312808-e1/02750312808-e1.jpg?ts=1757066211401&amp;w=449" alt="" loading="lazy" />
+          </div>
+        </article>
+        <div class="editorial-controls" hidden aria-label="ជ្រើសរើសការប្រមូល">
+          <button type="button" aria-label="ស្ទីលសម្រាប់រាល់ថ្ងៃ" aria-controls="editorial-slide-1" aria-pressed="true"></button>
+          <button type="button" aria-label="ស្បែកជើង" aria-controls="editorial-slide-2" aria-pressed="false"></button>
+          <button type="button" aria-label="គ្រឿងបន្លាស់" aria-controls="editorial-slide-3" aria-pressed="false"></button>
+        </div>
+      </section>
+
+      <div class="bestseller"><h2>ផលិតផលលក់ដាច់</h2><a href="../category/clothing.html">មើលទាំងអស់</a></div>
+
+      <div class="bestseller-items">
+        <div class="product">
+          <a href="../product/hooded_jacket_with_toggles.html">
+            <img
+              src="https://static.zara.net/assets/public/58ec/ebea/40c6470ab4ba/3ec8d4936d9b/06318352800-e1/06318352800-e1.jpg?ts=1758193445949&amp;w=750"
+              alt="អាវមានមួក"
+            />
+          </a>
+          <div class="product-info">
+            <a href="../product/hooded_jacket_with_toggles.html"
+              ><p>អាវមានមួក និងប៊ូតុងតង់</p></a
+            >
+            <p>KHR <strong>200,000</strong></p>
+            <p class="price-note">
+              តម្លៃសមាជិក:
+              <span class="member-price"> KHR 160,000</span>
             </p>
           </div>
         </div>
-        <div class="carousel-item" id="carousel-item">
-          <img
-            src="https://im.uniqlo.com/global-cms/spa/rese6d9d501626846a4112ccc9e296e90e6fr.jpg"
-            class="d-block w-100"
-            alt="..."
-          />
-          <!-- Slide 2 -->
-          <div class="carousel-caption d-none d-md-block" id="carousel-caption">
-            <h1>ទំនិញថ្មីៗ</h1>
-            <p>
-              កញ្ចប់ស្មាត និងគ្រាប់ឈុតថ្មីៗ បានចូលហើយ។
-              ទិញឥឡូវនេះដើម្បីប្ដូររូបរាង!
+        <div class="product">
+          <a href="../product/geometric_jacquard_shirt.html">
+            <img
+              src="https://static.zara.net/assets/public/83a2/5426/6c024c5f8562/f633faf9d8e1/05544501251-000-e1/05544501251-000-e1.jpg?ts=1754985888397&amp;w=750"
+              alt="អាវរាក់ប៉ាត់"
+            />
+          </a>
+          <div class="product-info">
+            <a href="../product/geometric_jacquard_shirt.html"
+              ><p>អាវពុម្ពរាងភាគហ៊ុន</p></a
+            >
+            <p>KHR <strong>200,000</strong></p>
+            <p class="price-note">
+              តម្លៃសមាជិក:
+              <span class="member-price">KHR 140,000</span>
             </p>
           </div>
         </div>
-        <div class="carousel-item" id="carousel-item">
-          <img
-            src="https://image.hm.com/content/dam/global_campaigns/season_02/men/ms42e2/scroll/MS42E2-basic-oversized-LP1-top-CPD-16x9.jpg?imwidth=4800"
-            class="d-block w-100"
-            alt="..."
-          />
-          <!-- Slide 3 -->
-          <div class="carousel-caption d-none d-md-block" id="carousel-caption">
-            <h1>ទិញដោយមានទំនុកចិត្ត</h1>
-            <p>រីករាយនឹងការដឹកជញ្ជូនរហ័ស ការប្ដូរងាយ និងសេវាអតិថិជនល្អ។</p>
+        <div class="product">
+          <a href="../product/ring.html">
+            <img
+              src="https://image.hm.com/assets/hm/85/19/8519231992adb6334085381e1f6acf49c62d8163.jpg?imwidth=1536"
+              alt="ច្រវាក់"
+            />
+          </a>
+          <div class="product-info">
+            <a href="../product/ring.html"><p>ចិញ្ចៀន</p></a>
+            <p>KHR <strong>32,000</strong></p>
+            <p class="price-note">
+              តម្លៃសមាជិក:
+              <span class="member-price">KHR 24,000</span>
+            </p>
           </div>
         </div>
-      </div>
-      <button
-        class="carousel-control-prev"
-        type="button"
-        data-bs-target="#carouselExampleAutoplaying"
-        data-bs-slide="prev"
-      >
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button
-        class="carousel-control-next"
-        type="button"
-        data-bs-target="#carouselExampleAutoplaying"
-        data-bs-slide="next"
-      >
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
-    </div>
-
-    <div class="bestseller"><h1>ផលិតផលលក់ដាច់</h1></div>
-
-    <div class="bestseller-items">
-      <div class="product">
-        <a href="/product/hooded_jacket_with_toggles.html">
-          <img
-            src="https://static.zara.net/assets/public/58ec/ebea/40c6470ab4ba/3ec8d4936d9b/06318352800-e1/06318352800-e1.jpg?ts=1758193445949&w=750"
-            alt="អាវមានមួក"
-          />
-        </a>
-        <div class="product-info">
-          <a href="/product/hooded_jacket_with_toggles.html"
-            ><p>អាវមានមួក និងប៊ូតុងតង់</p></a
-          >
-          <p>KHR <span style="font-weight: 600">200,000</span></p>
-          <p style="font-size: smaller">
-            តម្លៃសមាជិក:
-            <span style="color: red; font-weight: 500"> KHR 160,000</span>
-          </p>
-        </div>
-      </div>
-      <div class="product">
-        <a href="/product/geometric_jacquard_shirt.html">
-          <img
-            src="https://static.zara.net/assets/public/83a2/5426/6c024c5f8562/f633faf9d8e1/05544501251-000-e1/05544501251-000-e1.jpg?ts=1754985888397&w=750"
-            alt="អាវរាក់ប៉ាត់"
-          />
-        </a>
-        <div class="product-info">
-          <a href="/product/geometric_jacquard_shirt.html"
-            ><p>អាវពុម្ពរាងភាគហ៊ុន</p></a
-          >
-          <p>KHR <span style="font-weight: 600">200,000</span></p>
-          <p style="font-size: smaller">
-            តម្លៃសមាជិក:
-            <span style="color: red; font-weight: 500">KHR 140,000</span>
-          </p>
-        </div>
-      </div>
-      <div class="product">
-        <a href="">
-          <img
-            src="https://image.hm.com/assets/hm/85/19/8519231992adb6334085381e1f6acf49c62d8163.jpg?imwidth=1536"
-            alt="ច្រវាក់"
-          />
-        </a>
-        <div class="product-info">
-          <a href=""><p>ចិញ្ចៀន</p></a>
-          <p>KHR <span style="font-weight: 600">32,000</span></p>
-          <p style="font-size: smaller">
-            តម្លៃសមាជិក:
-            <span style="color: red; font-weight: 500">KHR 24,000</span>
-          </p>
-        </div>
-      </div>
-      <div class="product">
-        <a href="">
-          <img
-            src="https://image.hm.com/assets/hm/6d/58/6d5818e9a965e2df6957baaf54dcf53a75920e30.jpg?imwidth=1260"
-            alt="ស្បែកជើង"
-          />
-        </a>
-        <div class="product-info">
-          <a href="/product/tassel_dress_laofers_v2.html"
-            ><p>ស្បែកជើងទ្រនាប់</p></a
-          >
-          <p>KHR <span style="font-weight: 600">280,000</span></p>
-          <p style="font-size: smaller">
-            តម្លៃសមាជិក:
-            <span style="color: red; font-weight: 500">KHR 270,000</span>
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Featured Categories Section -->
-    <div class="featured-categories">
-      <h2>ទិញតាមប្រភេទ</h2>
-      <div class="featured-categories-items">
-        <div class="featured-categories-item">
-          <a href="/category/clothing.html"
-            ><img
-              src="https://image.hm.com/content/dam/regional-local-activities/ix-il/season-02-2025/men/ILM%20Denim%20w37%202X3.jpg?imwidth=396"
-              alt="សម្លៀកបំពាក់"
-            />
-            <p></p>
-            សម្លៀកបំពាក់</a
-          >
-        </div>
-        <div class="featured-categories-item">
-          <a href="/category/accessories.html"
-            ><img
-              src="https://static.zara.net/assets/public/c8b1/6d6a/25a04665bd41/4a357cabbc7d/02750312808-e1/02750312808-e1.jpg?ts=1757066211401&w=449"
-              alt="គ្រឿងបន្លាស់"
-            />
-            <p></p>
-            គ្រឿងបន្លាស់</a
-          >
-        </div>
-        <div class="featured-categories-item">
-          <a href="/category/shoes.html"
-            ><img
-              src="https://static.zara.net/assets/public/744d/9d2e/717c44128e31/ba9ddbab6546/12600620800-e2/12600620800-e2.jpg?ts=1746518599245&w=1500"
+        <div class="product">
+          <a href="../product/tassel_dress_laofers_v2.html">
+            <img
+              src="https://image.hm.com/assets/hm/6d/58/6d5818e9a965e2df6957baaf54dcf53a75920e30.jpg?imwidth=1260"
               alt="ស្បែកជើង"
             />
-            <p></p>
-            ស្បែកជើង</a
-          >
-        </div>
-      </div>
-    </div>
-
-    <div class="shop-all"><button>ទិញទាំងអស់</button></div>
-
-    <div class="img-grid">
-      <div class="img-grid-item">
-        <img
-          src="https://static.zara.net/assets/public/b81d/c27a/a7374967a559/4a1938b771c4/6318315700-ult1/6318315700-ult1.jpg?ts=1759476199352&w=822"
-          alt=""
-        />
-      </div>
-      <div class="img-grid-item">
-        <img
-          src="https://static.zara.net/assets/public/003b/ed5b/7b6b42ebb593/74d67545128b/06318315700-ult/06318315700-ult.jpg?ts=1759476205883&w=822"
-          alt=""
-        />
-      </div>
-      <div class="img-grid-item">
-        <img
-          src="https://static.zara.net/assets/public/17a8/a658/5c264e50890b/9f08592e0ed1/12404620800-ult/12404620800-ult.jpg?ts=1759476208017&w=822"
-          alt=""
-        />
-      </div>
-      <div class="img-grid-item">
-        <img
-          src="https://static.zara.net/assets/public/a138/2077/769648b28455/9ad04b5b8655/03286309529-ult/03286309529-ult.jpg?ts=1759476212688&w=822"
-          alt=""
-        />
-      </div>
-      <div class="img-grid-item">
-        <img
-          src="https://static.zara.net/assets/public/ceac/aaab/975d45dfb0c3/8dae7c02b586/13319520800-ult/13319520800-ult.jpg?ts=1759476215218&w=822"
-          alt=""
-        />
-      </div>
-      <div class="img-grid-item">
-        <img
-          src="https://static.zara.net/assets/public/f0eb/0ce9/c8194701b6b7/9fd046d6d84a/03286309529-ult1/03286309529-ult1.jpg?ts=1759476217585&w=822"
-          alt=""
-        />
-      </div>
-    </div>
-    <!-- Clothes Sidebar -->
-    <div class="offcanvas offcanvas-start" tabindex="-1" id="clothesSidebar">
-      <div class="offcanvas-flex">
-        <div class="sidebar-option">
-          <div class="top-sidebar">
-            <a
-              class="sidebarTrigger"
-              data-bs-target="#buttonSidebar"
-              href="#"
-              id="sidebar-back"
-              ><img
-                src="https://cdn-icons-png.flaticon.com/512/109/109618.png"
-                alt=""
-            /></a>
-            <button
-              type="button"
-              class="btn-close"
-              data-bs-dismiss="offcanvas"
-              id="sidebarClose"
-            ></button>
-          </div>
-          <div class="offcanvas-header">
-            <h1 style="font-family: Koulen">សម្លៀកបំពាក់</h1>
-          </div>
-          <div class="offcanvas-body">
-            <ul>
-              <li>
-                <a
-                  href=""
-                  style="
-                    font-size: 35px;
-                    font-weight: 400;
-                    font-family: siemreap;
-                  "
-                  >ផលិតផលថ្មី</a
-                >
-              </li>
-              <li>
-                <a
-                  href=""
-                  style="
-                    font-size: 35px;
-                    font-weight: 400;
-                    font-family: siemreap;
-                  "
-                  >ពាក់អ្វី</a
-                >
-              </li>
-              <li>
-                <a
-                  href=""
-                  style="
-                    font-size: 35px;
-                    font-weight: 400;
-                    font-family: siemreap;
-                  "
-                  >ប្រភេទខោកាបូយ</a
-                >
-              </li>
-            </ul>
-            <br /><br /><br />
-            <ul>
-              <li>
-                <a href="/category/clothing.html" style="font-family: siemreap"
-                  >មើលទាំងអស់</a
-                >
-              </li>
-              <li>
-                <a
-                  href="/item/bestseller-shirt.html"
-                  style="font-family: siemreap"
-                  >ផលិតផលលក់ដាច់</a
-                >
-              </li>
-              <li>
-                <a
-                  href="/item/hoodie&sweatshirts.html"
-                  style="font-family: siemreap"
-                  >ហូឌី និងស្វែតសឺត</a
-                >
-              </li>
-              <li>
-                <a href="/item/jeans.html" style="font-family: siemreap"
-                  >ខោកាបូយ</a
-                >
-              </li>
-
-              <li>
-                <a href="/item/t-shirt.html" style="font-family: siemreap"
-                  >អាវខ្លី</a
-                >
-              </li>
-              <li>
-                <a href="/item/shirt.html" style="font-family: siemreap">អាវ</a>
-              </li>
-              <li>
-                <a href="/item/jackets.html" style="font-family: siemreap"
-                  >អាវខោចង្កៀង</a
-                >
-              </li>
-            </ul>
+          </a>
+          <div class="product-info">
+            <a href="../product/tassel_dress_laofers_v2.html"
+              ><p>ស្បែកជើងទ្រនាប់</p></a
+            >
+            <p>KHR <strong>280,000</strong></p>
+            <p class="price-note">
+              តម្លៃសមាជិក:
+              <span class="member-price">KHR 270,000</span>
+            </p>
           </div>
         </div>
-        <div class="sidebar-img">
-          <div class="img-container">
-            <a href=""
+      </div>
+
+      <!-- Featured Categories Section -->
+      <div class="featured-categories">
+        <h2>ទិញតាមប្រភេទ</h2>
+        <div class="featured-categories-items">
+          <div class="featured-categories-item">
+            <a href="../category/clothing.html"
               ><img
                 src="https://image.hm.com/content/dam/regional-local-activities/ix-il/season-02-2025/men/ILM%20Denim%20w37%202X3.jpg?imwidth=396"
-                alt=""
-            /></a>
-            <a href=""><p class="sidebar-info">ជីន</p></a>
-          </div>
-          <div class="img-container">
-            <a href=""
-              ><img
-                src="https://image.hm.com/content/dam/global_campaigns/season_02/men/start-page-assets/w40/Tailored-Looks-NavCar-wk40-43.jpg?imwidth=396"
-                alt=""
-            /></a>
-            <a href=""><p class="sidebar-info">មើលសម្រស់លៃតម្រូវ</p></a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Accessories Sidebar -->
-    <div
-      class="offcanvas offcanvas-start"
-      tabindex="-1"
-      id="accessoriesSidebar"
-    >
-      <div class="offcanvas-flex">
-        <div class="sidebar-option">
-          <div class="top-sidebar">
-            <a
-              class="sidebarTrigger"
-              data-bs-target="#buttonSidebar"
-              href="#"
-              id="sidebar-back"
-              ><img
-                src="https://cdn-icons-png.flaticon.com/512/109/109618.png"
-                alt=""
-            /></a>
-            <button
-              type="button"
-              class="btn-close"
-              data-bs-dismiss="offcanvas"
-              id="sidebarClose"
-            ></button>
-          </div>
-          <div class="offcanvas-header">
-            <h1 style="font-family: Koulen">គ្រឿងបន្លាស់</h1>
-          </div>
-          <div class="offcanvas-body" id="clothesSidebar">
-            <ul>
-              <li>
-                <a
-                  href="/category/accessories.html"
-                  style="font-family: siemreap"
-                  >មើលទាំងអស់</a
-                >
-              </li>
-              <li>
-                <a
-                  href="/item/bestseller-accessories.html"
-                  style="font-family: siemreap"
-                  >ផលិតផលលក់ដាច់</a
-                >
-              </li>
-              <li>
-                <a
-                  href="/item/belt&suspenders.html"
-                  style="font-family: siemreap"
-                  >ខ្សែដៃ និងរន្ទះ</a
-                >
-              </li>
-              <li>
-                <a href="/item/hats&caps.html" style="font-family: siemreap"
-                  >មួក និងស្ទីល</a
-                >
-              </li>
-              <li>
-                <a href="/item/bags.html" style="font-family: siemreap"
-                  >កាបូប</a
-                >
-              </li>
-              <li>
-                <a href="/item/jewelry.html" style="font-family: siemreap"
-                  >គ្រឿងអលង្ការ</a
-                >
-              </li>
-              <li>
-                <a href="/item/glasses.html" style="font-family: siemreap">
-                  វ៉ែនតា</a
-                >
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="sidebar-img">
-          <div class="img-container">
-            <a href=""
-              ><img
-                src="https://image.hm.com/assets/hm/6f/7a/6f7a5f2069928db5f7ffde9d6e82f223fe571a99.jpg?imwidth=512"
-                alt=""
-            /></a>
-            <a href=""><p class="sidebar-info">មួក</p></a>
-          </div>
-          <div class="img-container">
-            <a href=""
-              ><img
-                src="https://image.hm.com/assets/hm/60/32/6032e0b9a520326bfe6309ae4781664aabcc2595.jpg?imwidth=1536"
-                alt=""
-            /></a>
-            <a href=""><p class="sidebar-info">ចន្រ្តត</p></a>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- Menu Sidebar -->
-    <div class="offcanvas offcanvas-start" tabindex="-1" id="buttonSidebar">
-      <div class="offcanvas-flex">
-        <div class="sidebar-option">
-          <div class="offcanvas-header">
-            <h1 style="font-family: Koulen">ម៉ឺនុយ</h1>
-            <button
-              type="button"
-              class="btn-close"
-              data-bs-dismiss="offcanvas"
-              id="sidebarClose"
-              style="margin-bottom: 25px"
-            ></button>
-          </div>
-          <div class="navbar-items-mobile">
-            <ul>
-              <li>
-                <a
-                  href="/index.html"
-                  style="color: black; font-weight: 600; font-family: siemreap"
-                  >ទំព័រដើម</a
-                >
-              </li>
-              <li>
-                <a
-                  class="sidebarTrigger"
-                  data-bs-target="#clothesSidebar"
-                  href="#"
-                  style="font-family: siemreap"
-                >
-                  សម្លៀកបំពាក់
-                </a>
-              </li>
-              <li>
-                <a
-                  class="sidebarTrigger"
-                  data-bs-target="#accessoriesSidebar"
-                  href="/category/accessories.html"
-                  style="font-family: siemreap"
-                >
-                  គ្រឿងបន្លាស់
-                </a>
-              </li>
-              <li>
-                <a
-                  class="sidebarTrigger"
-                  data-bs-target="#shoesSidebar"
-                  href="/category/shoes.html"
-                  style="font-family: siemreap"
-                >
-                  ស្បែកជើង
-                </a>
-              </li>
-
-              <li><a href="#" style="font-family: siemreap">លក់​ពិសេស</a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Shoes Sidebar -->
-    <div class="offcanvas offcanvas-start" tabindex="-1" id="shoesSidebar">
-      <div class="offcanvas-flex">
-        <div class="sidebar-option">
-          <div class="top-sidebar">
-            <a
-              class="sidebarTrigger"
-              data-bs-target="#buttonSidebar"
-              href="#"
-              id="sidebar-back"
-              ><img
-                src="https://cdn-icons-png.flaticon.com/512/109/109618.png"
-                alt=""
-            /></a>
-            <button
-              type="button"
-              class="btn-close"
-              data-bs-dismiss="offcanvas"
-              id="sidebarClose"
-            ></button>
-          </div>
-          <div class="offcanvas-header">
-            <h1 style="font-family: Koulen">ស្បែកជើង</h1>
-          </div>
-          <div class="offcanvas-body" id="clothesSidebar">
-            <ul>
-              <li>
-                <a href="/category/shoes.html" style="font-family: siemreap"
-                  >មើលទាំងអស់</a
-                >
-              </li>
-              <li>
-                <a
-                  href="/item/bestseller-shoes.html"
-                  style="font-family: siemreap"
-                  >ផលិតផលលក់ដាច់</a
-                >
-              </li>
-              <li>
-                <a href="/item/sneakers.html" style="font-family: siemreap"
-                  >ស្និគ័រ</a
-                >
-              </li>
-              <li>
-                <a href="/item/loafers.html" style="font-family: siemreap"
-                  >ឡូហ្វឺរ</a
-                >
-              </li>
-              <li>
-                <a href="/item/dress_shoes.html" style="font-family: siemreap"
-                  >ស្បែកជើងធម្មតា</a
-                >
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="sidebar-img">
-          <div class="img-container">
-            <a href=""
-              ><img
-                src="https://image.hm.com/assets/hm/96/fd/96fda74d953c16415d47e3b83bbf8a3c222783fc.jpg?imwidth=1536"
-                alt=""
-            /></a>
-            <a href=""><p class="sidebar-info">ឡូហ្វឺរ</p></a>
-          </div>
-          <div class="img-container">
-            <a href=""
-              ><img
-                src="https://image.hm.com/assets/hm/b2/91/b2911150169346220d6953d4fbb7dd598fe8f530.jpg?imwidth=1536"
-                alt=""
-            /></a>
-            <a href=""><p class="sidebar-info">ស្នីខ័រ</p></a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Testimonials Section -->
-    <div class="testimonials">
-      <h2>មតិរបស់អតិថិជន</h2>
-      <div class="testimonials-items">
-        <div class="testimonials-item">
-          <p>"គុណភាពល្អ និងដឹកជញ្ជូនរហ័ស! នឹងទិញម្តងទៀត។"</p>
-          <strong>- ដារា, ភ្នំពេញ</strong>
-        </div>
-        <div class="testimonials-item">
-          <p>"ខ្ញុំស្រលាញ់កូឡេកសិនថ្មី។ ជីនសមមហិ្ទបានល្អ!"</p>
-          <strong>- លីនណា, សៀមរាប</strong>
-        </div>
-        <div class="testimonials-item">
-          <p>"សេវាអតិថិជនល្អ និងការវេចខ្ចប់ស្អាត។"</p>
-          <strong>- ដូណា, បាត់ដំបង</strong>
-        </div>
-      </div>
-    </div>
-
-    <!-- Instagram Gallery -->
-    <div class="instagram-gallery" style="padding: 40px 0; background: #fafafa">
-      <h2>តាមដាននៅលើInstagram</h2>
-      <div>
-        <img
-          src="https://static.zara.net/assets/public/b81d/c27a/a7374967a559/4a1938b771c4/6318315700-ult1/6318315700-ult1.jpg?ts=1759476199352&w=200"
-          alt=""
-        />
-        <img
-          src="https://static.zara.net/assets/public/003b/ed5b/7b6b42ebb593/74d67545128b/06318315700-ult/06318315700-ult.jpg?ts=1759476205883&w=200"
-          alt=""
-        />
-        <img
-          src="https://static.zara.net/assets/public/17a8/a658/5c264e50890b/9f08592e0ed1/12404620800-ult/12404620800-ult.jpg?ts=1759476208017&w=200"
-          alt=""
-        />
-        <img
-          src="https://static.zara.net/assets/public/a138/2077/769648b28455/9ad04b5b8655/03286309529-ult/03286309529-ult.jpg?ts=1759476212688&w=200"
-          alt=""
-        />
-        <img
-          src="https://static.zara.net/assets/public/ceac/aaab/975d45dfb0c3/8dae7c02b586/13319520800-ult/13319520800-ult.jpg?ts=1759476215218&w=200"
-          alt=""
-        />
-      </div>
-      <p style="margin-top: 20px">
-        <a
-          href="https://instagram.com/"
-          target="_blank"
-          style="color: #222; text-decoration: underline"
-          >@obsidianthreads</a
-        >
-      </p>
-    </div>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-      document.addEventListener('DOMContentLoaded', () => {
-        const triggers = document.querySelectorAll('.sidebarTrigger');
-
-        triggers.forEach((trigger) => {
-          trigger.addEventListener('click', (e) => {
-            e.preventDefault();
-            const targetId = trigger.getAttribute('data-bs-target');
-            const target = document.querySelector(targetId);
-
-            // Hide any other open offcanvas
-            const openOffcanvas = document.querySelector('.offcanvas.show');
-            if (openOffcanvas && openOffcanvas !== target) {
-              bootstrap.Offcanvas.getInstance(openOffcanvas)?.hide();
-            }
-
-            if (target) {
-              const offcanvas = new bootstrap.Offcanvas(target);
-              offcanvas.show();
-
-              // Add auto-close when mouse leaves sidebar
-              target.addEventListener('mouseleave', () => {
-                const instance = bootstrap.Offcanvas.getInstance(target);
-                if (instance) {
-                  instance.hide();
-                }
-              });
-            }
-          });
-        });
-      });
-      document.addEventListener('DOMContentLoaded', function () {
-        var toastEl = document.querySelector('.toast');
-        var toast = new bootstrap.Toast(toastEl, { autohide: false });
-        toast.show();
-      });
-    </script>
-  </body>
-  <footer>
-    <div
-      style="
-        color: black;
-        padding: 40px 0 20px 0;
-        font-family: 'Roboto', sans-serif;
-      "
-    >
-      <div class="footer-container">
-        <!-- Brand & About -->
-        <div class="brand_about">
-          <img
-            src="https://i.pinimg.com/736x/10/3a/4c/103a4c3c2e365f5500df458c5edfeabf.jpg"
-            alt="Logo"
-          />
-          <p>
-            Obsidian Threads គឺជា ទីកន្លែងសម្រាប់ម៉ូតទំនើប និងគ្រឿងបន្លាស់។
-            គុណភាព ម៉ូត និងភាពសមស្រប សម្រាប់ទាំងអស់។
-          </p>
-        </div>
-        <!-- Quick Links -->
-        <div class="quick_link">
-          <h5 style="font-family: Koulen">តំណភ្ជាប់រហ័ស</h5>
-          <ul>
-            <li>
-              <a href="#" style="font-family: siemreap">ទំព័រដើម</a>
-            </li>
-            <li>
-              <a href="/category/clothing.html" style="font-family: siemreap"
-                >សម្លៀកបំពាក់</a
-              >
-            </li>
-            <li>
-              <a href="/category/shoes.html" style="font-family: siemreap"
-                >ស្បែកជើង</a
-              >
-            </li>
-            <li>
-              <a href="/category/accessories.html" style="font-family: siemreap"
-                >គ្រឿងបន្លាស់</a
-              >
-            </li>
-            <li>
-              <a href="#" style="font-family: siemreap">លក់ពិសេស</a>
-            </li>
-          </ul>
-        </div>
-        <!-- Contact Info -->
-        <div class="contact_info">
-          <h5>ទំនាក់ទំនង</h5>
-          <p>
-            អ៊ីមែល:
-            <a href="mailto:info@obsidianthreads.com"
-              >info@obsidianthreads.com</a
+                alt="សម្លៀកបំពាក់"
+              />
+              សម្លៀកបំពាក់</a
             >
-          </p>
-          <p>
-            ទូរស័ព្ទ:
-            <a href="tel:+85512345678">+855 177 209 29</a>
-          </p>
-          <p>ភ្នំពេញ, កម្ពុជា</p>
-        </div>
-        <!-- Social Media -->
-        <div class="social_media">
-          <h5>តាមយើង</h5>
-          <a href="https://facebook.com/" target="_blank">
-            <img
-              src="data:image/png;base64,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"
-              alt="Facebook"
-            />
-          </a>
-          <a href="https://instagram.com/" target="_blank">
-            <img
-              src="data:image/png;base64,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"
-              alt="Instagram"
-              style="width: 30px; height: 30px"
-            />
-          </a>
-          <a href="https://t.me/" target="_blank">
-            <img
-              src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAgVBMVEUAAAD///++vr6pqanq6ury8vKwsLD6+vrCwsKenp7l5eU0NDTLy8u1tbXFxcXj4+Pb29uMjIxkZGQ5OTkkJCRZWVlTU1OGhoahoaHv7+9iYmLT09NJSUl2dnZqamqPj48cHBwLCwuXl5cVFRV9fX0rKytxcXFEREQvLy8nJyc+Pj4wcib9AAAK9klEQVR4nO2d53riOBSGA7gQWoAkdBLaQML9X+ACxl3lFMmyZ/b7tc9O0xvb0ul6af3tenG9AOv6n9CUluNBexh0IgXD9mC8rOhftkzo97qv81X/Raz+av7a7fl2l2CP0FsvthsJWl6b82HtWVuHHUKvvb3uQXSx9tdt2w6lecJwNPlAwaU6zkeh8fUYJvSCLyJdrFVg+FGaJPSHn0y8SLPA5D5rjnAwNYIXado1ti5DhN7BIF6kg6G31Qjh+Gyc766vtYnFGSDszqzw3TVr14CwTT0aYPoYOibsygwyc+oznyOLcASzyri6sDZWBuGbmdMPotmbA0J/XhnfXSeyB0IlDCrlu6tTKWHP3gEhF/FVJRG+OuC761ARYc/+CSFTn/AY8YTVf4FZ4b9GLGFo0oOgaIXdVJGEY8d8dyHtcRxhxzXdQwt7hHacJLzOmGgOgtB/d02W6B3xMcIJ6/AJphqbJ+y6ZioI7FNBCeuxx2QFPRmBhOYDTXwBbTgY4cQ1jVATc4TVuoJwzU0RnlyTSHUyQ1jXJ3gXAFFP+O2aQin9t6glrOMumpV2R9UR1u8cLEp3LmoI62bJiKSxbtSE9bJFZVLbqEpC3/XagVJ6GkrC+rhLar1TCbeuVw7WmUZY/200lWJDlROuXa8aJXl4SkrYlF0mljR0IyV0HRfFaoolbNJHGEn2KUoI31yvl6AeitBd8oWuPobQVfqMJ7GbISTsuV4rUcL3VEjoIsNrQjMoodsMIUcBjLBpZ31WAi9DQFjf0JpegshUmbCJR2GqcqK/TFhdpZMNfeoJmxCZUWmkJby4XiJTFx1h2/UK2SqG3oqETTRI8yqapwXC5j/C0kMsENotaa5GHyrCpm+kkboKwqaa3HnN5ITNCOLrNZYScruyjOt46r71BuhlfckIPRuLZGg2fIYIh9g/6UkIa5UMPX5njGhsLcirhNDKSmkq9K5h3669mHBkZa0EvS9K/YfYLNhASFiTKPdJlIJYIf+SzF6TEi6trBepTSDOdqK30/QtSAndx592E2kpPtoUSWNSKaFr335V8l0z+sH+bamvnxC6PQz7r8qeWMLikr8vIXT5kp515feEbG3ymiaEznbSiyiMWxAhj5LkE2PC0PzSIfqYgwq2KQZznBSOCZ0c96s2rK0gpJS9xBtXTFh9ieXHATw5gbQLxuW1MeHRNIBae1SvPekF2+UJqz0rZh3c4AtaiauXI6wyxqbeXETsWKs0UjtHWFmBl3pKQm8qLE+n/VPbHOHVLIdE7wdJvUSk8OGCl403YtL9miX0cCOPaDoPSmvPaf04EwTPGB3EiLT3MoT2a9j6Hc3RF0aJWdEWSz3J1hlCy9Ulu5PWcom2uqPwLUY7Fk8tMoRWWyc/9ZaLF+2WP0IHg2xQnjOE9iZ4HNWbS6TnK7QR+/fkT2iTElqrvphqNpeHxs+M3kry6+Qiwr2fENqpgbqALJcw3ke2st9Bj8R7CaGNlJMwZFZWMqLoW/pb6PX03YTQ+Fa6CWBukZ88H3kHOuMFWySEZl2nD8jm8lD6hSlsuQF9JZOEkGbZivWlCpnlNE53cNWGxMimTBNCY+UJ7wv4GLlMtkVpDzBSfv2EkI/20BbeJN8a7JI/dlT+VMJfxoqMEm6GiFEOy4wRdVHPR2D55jEhP2Px5xvx+FqtIOPKfGp+METHItLySchN36+6qLmquSFTX7rfzWrSHT8JGfvxy8vvAjkSJ7dkfacyy2QePAnpQZrjFjuecp3bt1/1f4AD+Dhm74TUV30mSfbJ5efrjwFTH3lf0PBJSEvKzPFztwovC8Q24CWMgichwT35JAxr7OUzlHvQ9ssLAnaIhCCvtqSCef8H9gr8cUE4p8zcXhdqj39gnzDzqKYRUoaJhsUOhw3wp8Q6yIiEgHxmSd1iOFZ7zsdaVE94xPN5Je8ANFfmIWZmmkK4062ppPLfDh9hSUqNCghRZw5yNOO4nBFBvOfcEFl8HuJsGoCllSgUFBViRjtzc++xTYO0S/sd6HE4EsTjUYYsd/pPbJfit+SfV4BBEgriDzBDJhE3gBT7FiTr9jhZq8800bv/g8tus0tgYv+Qajj8bkdSy+RNVGt3QVpD7Fi832LHaY6roRBSGALUBSxKYleitfiEd21K+Ym10F6WJiakYkeqE0J2vPRyGKfPxxe32coTE1LxHItsvNREzPt9Pogghzvhr+NG40birimNeRvKW+y23ZYvKcSlXFPBri5I8xb2h0RAMqUlseerpLkn2y1ryHM+FrtJKc0fWp6D8UEJerToNRiJ0hyw3SkKmMHNWbF/7pk8vsVaDFGHPFDMCEauFsNmPY1qlJpa7EazbD2Nvc0UHrAoiV1bn62JslbXBhtmLFTItWhydW3WahPBSf2y+BtNtjbRWn0p4+Y0Vmr0rlx9qbUaYeJJeBd7hvgpR2irzptx6Sb7BMvXeduq1acD8ssn8rX6tvot6IDs2QCFfgtLPTP4CHkidgQjPqjs9j1d6YTsva/Y92Snd41skxqYslLsXbPTf4gPPsViuzul/kM7PaR0o43tWJR7SK2cF6Sr4B5ipkZFfcBWerlLAbbDF9AG4Ib/BL3cVl7TYqrw+3aAwGI23BCuqB/fxkyFQlVDZGpCEpDs0YaimQo2dtO8axFbFZ/6wA33eBbOxbBx6Oeqf9Ng/04bPuU6FuLZJhbm02RTNrnopy6Jwdxo9lmqzH+bnzGUeR0L4d2Nurib6QjIZgwZPxJ3KWHpI9+raqu4EQzZnCjjs776yeEnOmwV9cHMk0s668v4vLZN/NKJ/fW+NMbB9OXk89pMz9x79tv50oCELOfGO+8VM/dMJ6Git8VXDH2VOB+8f1Y1N9Hw7MvH+kNlCklYSMsLUCtnXxqOud1D+p7uhyYolOOlRtXzS83OoF20wkAfTS+7G6w9XTOD1uxDvM5Ab/1PMTLOaebSzhF2Mws6726wHItNEagm87xz7gYr16ef5+1oblvG3WCl1QAz2Z3N1U/cDZbnBJmr7+xuhP7osamyqmZFw23K/8vd/Ra78/zEy/zC7reowYxIqoB3lDR36DX4npl/4K6gv/++p2ZekYC6s6uRl83g7l1r4H6KvDuvNpOhwULff9i4e63wd1g27KIEeUZLUQ/SpGssSXfJ/gP3Af8Ddzo3Zreh38vdkN2Gcbd6My4P0rTd6mrr6r+h6lqvtdWDtbqaRSBtyY6+PpLbbWxX+qorQAVo9cPM4dJPYYIQ1vhiUgAgiLC2TxHUrgKrU67ntwirfARWYtdxRwUWPkJrzet3LkJHkICr6etm3YAHiMD7Beplo8L7bhEdEX59nClMWyqq56MuLjGqaxPX1VKP/QY3vADZt1OHjxHZ8YftTBKN1alUU2xnOL73ym00HDmIi0TY6rlL2/Tx8zYphO6Sb6QGFVqHYM9FScqM8ADJhC6+RvwXyCNs+dU6jSficA0GYaWv6iftBeUStlojmxNDUl0YcwuYhDefyr413scMWjRPmLlkxI5+mXwGCG/vqr3vUX1LW2WEN3vcznwb1B2JUhkhbLWWC+MjC9T358JliPCmgUmvA36Xi1bmCG9GwNDMFzkLcENA1TJJeNMy4D7JVWDo7YxlmPCmcDShHiDH+Ygx7kUi84R3ee3tFTeYaX/dtg0/vKfsEN7lrRfbDQRzvzkf1nbo7rJH+JDvdReTqSwo0J9OFl2P7DXAZJkw0XI8aA+DTqRg2B6MTe6XKlVF6E7/EzZf/wG7b5HcvjqSMgAAAABJRU5ErkJggg=="
-              alt="Telegram"
-            />
-          </a>
+          </div>
+          <div class="featured-categories-item">
+            <a href="../category/accessories.html"
+              ><img
+                src="https://static.zara.net/assets/public/c8b1/6d6a/25a04665bd41/4a357cabbc7d/02750312808-e1/02750312808-e1.jpg?ts=1757066211401&amp;w=449"
+                alt="គ្រឿងបន្លាស់"
+              />
+              គ្រឿងបន្លាស់</a
+            >
+          </div>
+          <div class="featured-categories-item">
+            <a href="../category/shoes.html"
+              ><img
+                src="https://static.zara.net/assets/public/744d/9d2e/717c44128e31/ba9ddbab6546/12600620800-e2/12600620800-e2.jpg?ts=1746518599245&amp;w=1500"
+                alt="ស្បែកជើង"
+              />
+              ស្បែកជើង</a
+            >
+          </div>
         </div>
       </div>
-      <hr
-        style="
-          border: 0;
-          border-top: 1px solid #444;
-          margin: 30px auto 15px auto;
-          width: 80%;
-        "
-      />
-      <div style="text-align: center; font-size: 14px">
-        <p style="margin: 0 0 5px 0">
-          <span style="font-family: 'Khmer OS Siemreap'">
-            ធ្វើដោយនិស្សិត​: ជា គីម៉េង | ជំនាញ MIS ឆ្នាំទី១​ ឆមាសទី២ | វេនព្រឹក
-            | ក្រុម SW8 ជំនាន់​ 23 | វិទ្យាស្ថានសុីតិក | បង្រៀនដោយលោកគ្រូ Ry
-            Visan | មុខវិជ្ជា​ Web Development I
-          </span>
-        </p>
-        <p style="margin: 0">
-          &copy; 2025 Obsidian Threads | រក្សាសិទ្ធិទាំងអស់
+
+      <div class="shop-all"><a class="shop-button" href="../category/clothing.html">មើលសម្លៀកបំពាក់ទាំងអស់</a></div>
+
+      <div class="img-grid">
+        <div class="img-grid-item">
+          <img
+            src="https://static.zara.net/assets/public/b81d/c27a/a7374967a559/4a1938b771c4/6318315700-ult1/6318315700-ult1.jpg?ts=1759476199352&amp;w=822"
+            alt=""
+          />
+        </div>
+        <div class="img-grid-item">
+          <img
+            src="https://static.zara.net/assets/public/003b/ed5b/7b6b42ebb593/74d67545128b/06318315700-ult/06318315700-ult.jpg?ts=1759476205883&amp;w=822"
+            alt=""
+          />
+        </div>
+        <div class="img-grid-item">
+          <img
+            src="https://static.zara.net/assets/public/17a8/a658/5c264e50890b/9f08592e0ed1/12404620800-ult/12404620800-ult.jpg?ts=1759476208017&amp;w=822"
+            alt=""
+          />
+        </div>
+        <div class="img-grid-item">
+          <img
+            src="https://static.zara.net/assets/public/a138/2077/769648b28455/9ad04b5b8655/03286309529-ult/03286309529-ult.jpg?ts=1759476212688&amp;w=822"
+            alt=""
+          />
+        </div>
+        <div class="img-grid-item">
+          <img
+            src="https://static.zara.net/assets/public/ceac/aaab/975d45dfb0c3/8dae7c02b586/13319520800-ult/13319520800-ult.jpg?ts=1759476215218&amp;w=822"
+            alt=""
+          />
+        </div>
+        <div class="img-grid-item">
+          <img
+            src="https://static.zara.net/assets/public/f0eb/0ce9/c8194701b6b7/9fd046d6d84a/03286309529-ult1/03286309529-ult1.jpg?ts=1759476217585&amp;w=822"
+            alt=""
+          />
+        </div>
+      </div>
+
+      <!-- Testimonials Section -->
+      <div class="testimonials">
+        <h2>មតិរបស់អតិថិជន</h2>
+        <div class="testimonials-items">
+          <div class="testimonials-item">
+            <p>"គុណភាពល្អ និងដឹកជញ្ជូនរហ័ស! នឹងទិញម្តងទៀត។"</p>
+            <strong>- ដារា, ភ្នំពេញ</strong>
+          </div>
+          <div class="testimonials-item">
+            <p>"ខ្ញុំស្រលាញ់កូឡេកសិនថ្មី។ ជីនសមមហិ្ទបានល្អ!"</p>
+            <strong>- លីនណា, សៀមរាប</strong>
+          </div>
+          <div class="testimonials-item">
+            <p>"សេវាអតិថិជនល្អ និងការវេចខ្ចប់ស្អាត។"</p>
+            <strong>- ដូណា, បាត់ដំបង</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instagram Gallery -->
+      <div class="instagram-gallery">
+        <h2>តាមដាននៅលើInstagram</h2>
+        <div class="gallery">
+          <img
+            src="https://static.zara.net/assets/public/b81d/c27a/a7374967a559/4a1938b771c4/6318315700-ult1/6318315700-ult1.jpg?ts=1759476199352&amp;w=200"
+            alt=""
+          />
+          <img
+            src="https://static.zara.net/assets/public/003b/ed5b/7b6b42ebb593/74d67545128b/06318315700-ult/06318315700-ult.jpg?ts=1759476205883&amp;w=200"
+            alt=""
+          />
+          <img
+            src="https://static.zara.net/assets/public/17a8/a658/5c264e50890b/9f08592e0ed1/12404620800-ult/12404620800-ult.jpg?ts=1759476208017&amp;w=200"
+            alt=""
+          />
+          <img
+            src="https://static.zara.net/assets/public/a138/2077/769648b28455/9ad04b5b8655/03286309529-ult/03286309529-ult.jpg?ts=1759476212688&amp;w=200"
+            alt=""
+          />
+          <img
+            src="https://static.zara.net/assets/public/ceac/aaab/975d45dfb0c3/8dae7c02b586/13319520800-ult/13319520800-ult.jpg?ts=1759476215218&amp;w=200"
+            alt=""
+          />
+        </div>
+        <p style="margin-top: 20px">
+          <a
+            href="https://instagram.com/"
+            target="_blank"
+            style="color: #222; text-decoration: underline"
+            >@obsidianthreads</a
+          >
         </p>
       </div>
-    </div>
-  </footer>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div class="site-footer-grid">
+          <div class="site-footer-brand">
+            <a class="site-footer-wordmark" href="../category/index-kh.html">
+              <img src="https://i.pinimg.com/736x/10/3a/4c/103a4c3c2e365f5500df458c5edfeabf.jpg" alt="" width="54" height="54" loading="lazy" />
+              <span lang="en">Obsidian Threads</span>
+            </a>
+            <p>សម្លៀកបំពាក់ ស្បែកជើង និងគ្រឿងបន្លាស់។</p>
+          </div>
+          <nav class="site-footer-group" aria-label="ទិញទំនិញ">
+            <h2>ទិញទំនិញ</h2>
+            <ul>
+              <li><a href="../category/clothing.html">សម្លៀកបំពាក់</a></li>
+              <li><a href="../category/shoes.html">ស្បែកជើង</a></li>
+              <li><a href="../category/accessories.html">គ្រឿងបន្លាស់</a></li>
+            </ul>
+          </nav>
+          <section class="site-footer-group" aria-labelledby="site-footer-contact">
+            <h2 id="site-footer-contact">ទំនាក់ទំនង</h2>
+            <ul>
+              <li><a href="mailto:info@obsidianthreads.com">info@obsidianthreads.com</a></li>
+              <li><a href="tel:+85517720929">+855 17 720 929</a></li>
+              <li><a href="../category/contact.html#contact-location-title">មកកាន់ហាង</a></li>
+            </ul>
+          </section>
+          <nav class="site-footer-group" aria-label="បណ្ដាញសង្គម">
+            <h2>តាមដានយើង</h2>
+            <ul>
+              <li><a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+              <li><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="site-footer-base">
+          <small>&copy; 2025 Obsidian Threads</small>
+          <a href="#top">ត្រឡប់ទៅខាងលើ</a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

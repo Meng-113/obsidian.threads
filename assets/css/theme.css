@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light;
+  accent-color: #000;
+  --ink: #000;
+  --paper: #fff;
+  --white: #fff;
+  --muted: #555;
+  --line: #d8d8d8;
+  --wash: #f2f2f2;
+  --ease: cubic-bezier(.2, .75, .25, 1);
+}
+
+a { color: inherit; }
+::selection { color: var(--white); background: var(--ink); }
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(.bag-toggle, .shop-all-link, .carousel-control-prev, .carousel-control-next, .gallery-thumbs button,
+      .info-item button, .dialog-close, .bag-quantity button, .size-option label) {
+    transition: scale .18s var(--ease), background-color .2s var(--ease), color .2s var(--ease);
+  }
+
+  :is(.bag-toggle, .shop-all-link, .carousel-control-prev, .carousel-control-next, .gallery-thumbs button,
+      .info-item button, .dialog-close, .bag-quantity button, .size-option label):active {
+    scale: .96;
+  }
+}

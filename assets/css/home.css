@@ -1,3 +1,5 @@
+@import url("./theme.css");
+
 * {
   margin: 0;
   padding: 0;
@@ -68,41 +70,37 @@ html {
   height: 27px;
   margin-right: 15px;
 }
-.icon-flag img {
-  width: 38px;
-  height: 23px;
-  margin-right: 15px;
-}
+
 #menu-btn {
   font-size: 30px;
   cursor: pointer;
   display: none;
 }
 
-#carousel-item {
+#carouselExampleAutoplaying .carousel-item {
   width: 100%;
   height: auto;
   object-fit: cover;
 }
-#carousel-item img {
+#carouselExampleAutoplaying .carousel-item img {
   width: 100%;
   height: 800px;
 }
-#carousel-caption {
+#carouselExampleAutoplaying .carousel-caption {
   position: absolute;
   top: 55%;
   left: 50%;
   transform: translate(-50%, -50%);
   text-align: center;
-  color: red;
+  color: var(--white);
 }
-#carousel-caption h1 {
+#carouselExampleAutoplaying .carousel-caption h1 {
   font-size: 60px;
   font-family: 'Zalando Sans', sans-serif;
   font-weight: bold;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
-#carousel-caption p {
+#carouselExampleAutoplaying .carousel-caption p {
   font-size: 20px;
   font-family: 'Zalando Sans', sans-serif;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
@@ -204,7 +202,7 @@ html {
   text-align: center;
   padding-bottom: 50px;
 }
-.shop-all button {
+.shop-all .shop-all-link {
   width: 200px;
   height: 50px;
   background-color: black;
@@ -216,7 +214,7 @@ html {
   transition: 0.3s;
   border-radius: 20px;
 }
-.shop-all button:hover {
+.shop-all .shop-all-link:hover {
   background-color: #5c5c5c;
   transition: 0.3s;
 }
@@ -248,38 +246,38 @@ html {
   display: flex;
   height: 100%;
 }
-#sidebar-back {
+.sidebar-back {
   padding-top: 20px;
   padding-left: 20px;
   display: none;
 }
-#sidebar-back img {
+.sidebar-back img {
   width: 25px;
   height: 25px;
 }
-#sidebarClose {
+.sidebar-close {
   display: none;
 }
 .sidebar-option {
   width: 80%;
   height: auto;
 }
-#clothesSidebar {
+.sidebar-collection {
   padding: 20px;
 }
-#clothesSidebar ul {
+.sidebar-collection ul {
   list-style-type: none;
   padding: 0;
 }
-#clothesSidebar ul li {
+.sidebar-collection ul li {
   margin-bottom: 10px;
 }
-#clothesSidebar ul li a {
+.sidebar-collection ul li a {
   text-decoration: none;
   color: #333;
   font-size: 16px;
 }
-#clothesSidebar ul li a:hover {
+.sidebar-collection ul li a:hover {
   color: silver;
 }
 .img-container {
@@ -356,96 +354,6 @@ html {
   border-radius: 8px;
 }
 
-.footer-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 40px;
-  padding: 0 20px;
-}
-.brand_about {
-  flex: 1 1 220px;
-  min-width: 220px;
-}
-.brand_about img {
-  width: 80px;
-  border-radius: 12px;
-  margin-bottom: 15px;
-}
-.brand_about p {
-  margin-bottom: 10px;
-  font-size: 15px;
-}
-.quick_link {
-  flex: 1 1 160px;
-  min-width: 160px;
-}
-.quick_link h5 {
-  color: black;
-  margin-bottom: 15px;
-}
-.quick_link ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-.quick_link li a {
-  color: black;
-  text-decoration: none;
-} 
-.contact_info {
-  flex: 1 1 220px;
-  min-width: 220px;
-}
-.contact_info h5 {
-  color: #fff;
-  margin-bottom: 15px;
-}
-.contact_info p {
-  margin-bottom: 8px;
-  font-size: 15px;
-}
-.contact_info a {
-  color: black;
-  text-decoration: underline;
-}
-.social_media {
-  flex: 1 1 120px;
-  min-width: 120px;
-}
-.social_media h5 {
-  color: #fff;
-  margin-bottom: 15px;
-}
-.social_media a {
-  text-decoration: none;
-  margin-right: 10px;
-}
-.social_media img {
-  width: 28px;
-}
-footer {
-  color: #eee;
-  text-align: center;
-  padding: 20px 10px;
-  font-family: 'Roboto', sans-serif;
-  height: 100px;
-}
-
-footer p {
-  font-family: 'Khmer OS Siemreap';
-  margin: 5px 0;
-}
-
-footer hr {
-  width: 60%;
-  margin: 10px auto;
-  border: 0;
-  border-top: 1px solid #666;
-}
 /* Tablets: 481px - 1279px */
 @media (min-width: 481px) and (max-width: 1279px) {
   .navbar-items {
@@ -479,13 +387,13 @@ footer hr {
     font-style: light;
     font-family: 'Roboto', sans-serif;
   }
-  #carousel-item img {
+  #carouselExampleAutoplaying .carousel-item img {
     height: 500px;
   }
-  #carousel-caption h1 {
+  #carouselExampleAutoplaying .carousel-caption h1 {
     font-size: 45px;
   }
-  #carousel-caption p {
+  #carouselExampleAutoplaying .carousel-caption p {
     font-size: 15px;
   }
   .bestseller h1 {
@@ -531,7 +439,7 @@ footer hr {
     text-align: center;
     padding-bottom: 50px;
   }
-  .shop-all button {
+  .shop-all .shop-all-link {
     width: 200px;
     height: 50px;
     background-color: black;
@@ -543,7 +451,7 @@ footer hr {
     transition: 0.3s;
     border-radius: 20px;
   }
-  .shop-all button:hover {
+  .shop-all .shop-all-link:hover {
     background-color: #5c5c5c;
     transition: 0.3s;
   }
@@ -563,7 +471,7 @@ footer hr {
     width: 100%;
     height: auto;
   }
-  #sidebar-back {
+  .sidebar-back {
     display: block;
   }
   .offcanvas-flex {
@@ -574,22 +482,22 @@ footer hr {
     width: 100%;
     height: auto;
   }
-  #clothesSidebar {
+  .sidebar-collection {
     padding: 20px;
   }
-  #clothesSidebar ul {
+  .sidebar-collection ul {
     list-style-type: none;
     padding: 0;
   }
-  #clothesSidebar ul li {
+  .sidebar-collection ul li {
     margin-bottom: 10px;
   }
-  #clothesSidebar ul li a {
+  .sidebar-collection ul li a {
     text-decoration: none;
     color: #333;
     font-size: 16px;
   }
-  #clothesSidebar ul li a:hover {
+  .sidebar-collection ul li a:hover {
     color: silver;
   }
   .sidebar-img {
@@ -602,12 +510,9 @@ footer hr {
     width: 100%;
     margin-bottom: 10px;
   }
-  footer {
-    height: 140px;
-  }
 }
 /* Mobile Phones: up to 480px */
-@media (max-width: 446px) {
+@media (max-width: 480px) {
   .navbar-items {
     display: none;
   }
@@ -625,11 +530,7 @@ footer hr {
     height: 20px;
     margin-right: 10px;
   }
-  .icon-flag img {
-    width: 28px;
-    height: 20px;
-    margin-right: 10px;
-  }
+
   .button-up {
     display: none;
   }
@@ -652,7 +553,7 @@ footer hr {
     font-style: light;
     font-family: 'Roboto', sans-serif;
   }
-  #carousel-item img {
+  #carouselExampleAutoplaying .carousel-item img {
     height: 320px;
   }
 
@@ -698,12 +599,12 @@ footer hr {
   .shop-all {
     padding-bottom: 40px;
   }
-  .shop-all button {
+  .shop-all .shop-all-link {
     width: 180px;
     height: 40px;
     font-size: 15px;
   }
-  .shop-all button:hover {
+  .shop-all .shop-all-link:hover {
     background-color: #5c5c5c;
     transition: 0.3s;
   }
@@ -724,11 +625,11 @@ footer hr {
     align-items: center;
     justify-content: space-between;
   }
-  #sidebar-back {
+  .sidebar-back {
     display: flex;
     display: block;
   }
-  #sidebarClose {
+  .sidebar-close {
     margin-top: 20px;
     margin-right: 20px;
     display: block;
@@ -741,22 +642,22 @@ footer hr {
     width: 100%;
     height: auto;
   }
-  #clothesSidebar {
+  .sidebar-collection {
     padding: 20px;
   }
-  #clothesSidebar ul {
+  .sidebar-collection ul {
     list-style-type: none;
     padding: 0;
   }
-  #clothesSidebar ul li {
+  .sidebar-collection ul li {
     margin-bottom: 10px;
   }
-  #clothesSidebar ul li a {
+  .sidebar-collection ul li a {
     text-decoration: none;
     color: #333;
     font-size: 16px;
   }
-  #clothesSidebar ul li a:hover {
+  .sidebar-collection ul li a:hover {
     color: silver;
   }
   .sidebar-img {
@@ -778,11 +679,92 @@ footer hr {
     margin-top: 15px;
     margin-left: 75px;
   }
-  footer {
-    height: auto;
-    padding: 20px 10px;
+}
+
+/* Keep the original layout and smooth the image transitions. */
+#carouselExampleAutoplaying .carousel-item {
+  transition: opacity .65s ease-in-out;
+}
+
+#carouselExampleAutoplaying .carousel-item img,
+.bestseller-items .product img {
+  object-fit: cover;
+}
+
+#carouselExampleAutoplaying .image-unavailable {
+  background: var(--ink);
+}
+
+#carouselExampleAutoplaying .image-unavailable img {
+  visibility: hidden;
+}
+
+#carouselExampleAutoplaying .image-unavailable .carousel-caption {
+  display: block !important;
+}
+
+#carouselExampleAutoplaying .image-unavailable .carousel-caption h1 {
+  font-size: clamp(1.5rem, 5vw, 3.75rem);
+}
+
+.bestseller-items .product img,
+.featured-categories-item {
+  transition: transform .4s ease;
+}
+
+.bestseller-items .product:focus-within img,
+.featured-categories-item:focus-within {
+  transform: scale(1.02);
+}
+
+.shop-all .shop-all-link {
+  display: inline-grid;
+  place-items: center;
+  color: white;
+  text-decoration: none;
+}
+
+/* Match the original header palette for the existing bag control. */
+.navbar .bag-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  padding: .35rem .55rem;
+  border: 1px solid #222;
+  border-radius: .25rem;
+  background: white;
+  color: #222;
+  font: 600 .85rem/1.1 'Roboto', sans-serif;
+  white-space: nowrap;
+}
+
+.navbar .bag-toggle:hover {
+  background: #222;
+  color: white;
+}
+
+.navbar .bag-count {
+  min-width: 1ch;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-wrap: nowrap;
+    padding-inline: 8px;
   }
-  footer p {
-    font-size: 14px;
+
+  .navbar .icon {
+    width: auto;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  #carouselExampleAutoplaying .carousel-item,
+  .bestseller-items .product img,
+  .featured-categories-item { transition-duration: 0s; transform: none; }
+  .bestseller-items .product img:hover,
+  .bestseller-items .product:focus-within img,
+  .featured-categories-item:is(:hover, :focus-within) { transform: none; }
 }
