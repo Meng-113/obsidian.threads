@@ -1,0 +1,1401 @@
+[
+  {
+    "url": "index.html",
+    "title": "Obsidian Threads",
+    "source": "src/pages/index.html",
+    "cards": [
+      {
+        "product": "hooded_jacket_with_toggles",
+        "template": "cards/variant-02.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "geometric_jacquard_shirt",
+        "template": "cards/variant-01.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "ring",
+        "template": "cards/variant-10.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "tassel_dress_laofers_v2",
+        "template": "cards/variant-08.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "category/accessories.html",
+    "title": "Accessories | Obsidian Threads",
+    "source": "src/pages/category/accessories.html",
+    "cards": [
+      {
+        "product": "round_sunglassess",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "rectanglar_sunglassess",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "square_limition_edition_sunglassess",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "briko_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "limited_edition_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "oval_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "rectangular_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "matte_metal_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "ring",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-2"
+      },
+      {
+        "product": "5-packs-of_earrings",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "spike_detail_bracelet",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "spike_detail_necklace",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "2-packs-of_necklaces",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "2-packs-of_necklaces-silver",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "trucker_cap_with_motif",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "applqued_twill_cap",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "cotton_twill_cap",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "cotton_cap_with_embroidery",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "cotton_twill_cap-pink",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "lyocell_blend_bucket_hat",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "twill_bucket_hats",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "nylon_bucket_hats",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "padded_backpack",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "weekend_bag",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "leather_weekend_bag",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "crossboby_bag-v1",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "crossbody_bag-v2",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "crossbody_bag-v3",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "canvas_bag",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "chunky_derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "chunky_derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-2"
+      },
+      {
+        "product": "chunky_derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-3"
+      },
+      {
+        "product": "monkstrap_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "monkstrap_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-2"
+      }
+    ]
+  },
+  {
+    "url": "category/clothing.html",
+    "title": "Clothing | Obsidian Threads",
+    "source": "src/pages/category/clothing.html",
+    "cards": [
+      {
+        "product": "regular_fit_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "overside_fit_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_boxy_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_t-shirt_egg",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt-black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt-blue",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt-white",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt-f1",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "geometric_jacquard_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regulaR-fit_jersey_resort_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regular-fit_lyocell-blend_resort_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regular-fit_boxy_poplin_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose-fit_poplin_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "slim-fit_polo_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regular-fit_corduroy_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose-fit_flannel_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose-fit_hooded_jacket-blue",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "oversize-fit_printed_hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose-fit_hooded_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose-fit_printed_hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "neoprene-effect-zip_up-hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "neoprene-effect_hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "neoprene-effect_hoodie-black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_zip_hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "neoprene-effect-fit-sweatshirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "quarter-zip_sweatshirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "contrast_stripe_sweatshirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "patch_crew_neak_sweatshirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "tectured_technical_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "textured_zip_up_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "water_repellent_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_hooded_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "hooded_jacket_with_toggles",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "relaxed_fit_corduroy_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "jacket_with_faux_shearling",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_hooded_jacket_egg",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regular_fit_felted_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_cropped_fit_jacket",
+        "template": "cards/variant-07.html"
+      },
+      {
+        "product": "comfort_suit_blazer",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "slim_fit_single_breasted_jacket",
+        "template": "cards/variant-05.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "super_baggy_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "fairfax_baggy_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "fairfax_baggy_jeans_JEAN",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "collins_baggy_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "collins_baggy_jeans_JEAN",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy_fit_twisted-seam_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy_fit_jeans_JEAN",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "ballnoon_fit_jeans_with_twisted_seam",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "houston_loose_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy__jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "belted_relaxed_fit_jeans_white",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "striped_baggy_fit_jean",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "ballnoon_fit_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy_fit_twisted_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy_wide_leg_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "jeans_ballnoon_fit",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "belted_relaxed_fit_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_ballnoon_fit_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "category/contact.html",
+    "title": "Contact | Obsidian Threads",
+    "source": "src/pages/category/contact.html",
+    "cards": []
+  },
+  {
+    "url": "category/index-kh.html",
+    "title": "Obsidian Threads",
+    "source": "src/pages/category/index-kh.html",
+    "cards": [
+      {
+        "product": "hooded_jacket_with_toggles",
+        "template": "cards/variant-03.html",
+        "presentation": "listing-2"
+      },
+      {
+        "product": "geometric_jacquard_shirt",
+        "template": "cards/variant-06.html",
+        "presentation": "listing-2"
+      },
+      {
+        "product": "ring",
+        "template": "cards/variant-04.html",
+        "presentation": "listing-3"
+      },
+      {
+        "product": "tassel_dress_laofers_v2",
+        "template": "cards/variant-09.html",
+        "presentation": "listing-2"
+      }
+    ]
+  },
+  {
+    "url": "category/shoes.html",
+    "title": "Shoes | Obsidian Threads",
+    "source": "src/pages/category/shoes.html",
+    "cards": [
+      {
+        "product": "leather_penny_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "tassel_dress_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "chunky_fringed_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "tassel_dress_laofers_v2",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-3"
+      },
+      {
+        "product": "leather_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "tassel_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "laofers_with_metal_buckle",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "derby_shoes",
+        "template": "cards/variant-05.html"
+      },
+      {
+        "product": "chunky_derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-4"
+      },
+      {
+        "product": "monkstrap_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-3"
+      },
+      {
+        "product": "canvas_sneaker",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneakers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneakers_brown",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneakers_dark_brown",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneaker_brown_black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneakers_white_black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "canvas_sneaker_black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/bags.html",
+    "title": "BAGS | Obsidian Threads",
+    "source": "src/pages/item/bags.html",
+    "cards": [
+      {
+        "product": "padded_backpack",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "weekend_bag",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "leather_weekend_bag",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "crossboby_bag-v1",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "crossbody_bag-v2",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "crossbody_bag-v3",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "canvas_bag",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/belt&suspenders-DESKTOP-9KT58NP.html",
+    "title": "Belts & Suspenders | Obsidian Threads",
+    "source": "src/pages/item/belt&suspenders-DESKTOP-9KT58NP.html",
+    "cards": []
+  },
+  {
+    "url": "item/belt&suspenders.html",
+    "title": "BELTS & SUSPENDERS | Obsidian Threads",
+    "source": "src/pages/item/belt&suspenders.html",
+    "cards": [
+      {
+        "product": "derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "chunky_derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "chunky_derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-2"
+      },
+      {
+        "product": "chunky_derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-3"
+      },
+      {
+        "product": "monkstrap_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "monkstrap_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-2"
+      }
+    ]
+  },
+  {
+    "url": "item/bestseller-accessories.html",
+    "title": "HATS & CAPS | Obsidian Threads",
+    "source": "src/pages/item/bestseller-accessories.html",
+    "cards": [
+      {
+        "product": "trucker_cap_with_motif",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "applqued_twill_cap",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "cotton_twill_cap",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "cotton_cap_with_embroidery",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "cotton_twill_cap-pink",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "lyocell_blend_bucket_hat",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "twill_bucket_hats",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "nylon_bucket_hats",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/bestseller-shirt.html",
+    "title": "BEST SELLERS | Obsidian Threads",
+    "source": "src/pages/item/bestseller-shirt.html",
+    "cards": [
+      {
+        "product": "hooded_jacket_with_toggles",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/bestseller-shoes.html",
+    "title": "The shoe edit | Obsidian Threads",
+    "source": "src/pages/item/bestseller-shoes.html",
+    "cards": [
+      {
+        "product": "leather_penny_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "chunky_fringed_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "tassel_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "derby_shoes",
+        "template": "cards/variant-05.html"
+      },
+      {
+        "product": "canvas_sneaker",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneakers_dark_brown",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/dress_shoes.html",
+    "title": "DRESS SHOES | Obsidian Threads",
+    "source": "src/pages/item/dress_shoes.html",
+    "cards": [
+      {
+        "product": "derby_shoes",
+        "template": "cards/variant-05.html"
+      },
+      {
+        "product": "chunky_derby_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-4"
+      },
+      {
+        "product": "monkstrap_shoes",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-3"
+      }
+    ]
+  },
+  {
+    "url": "item/glasses.html",
+    "title": "GLASSES | Obsidian Threads",
+    "source": "src/pages/item/glasses.html",
+    "cards": [
+      {
+        "product": "round_sunglassess",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "rectanglar_sunglassess",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "square_limition_edition_sunglassess",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "briko_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "limited_edition_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "oval_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "rectangular_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "matte_metal_sunglasses",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/hats&caps.html",
+    "title": "HATS & CAPS | Obsidian Threads",
+    "source": "src/pages/item/hats&caps.html",
+    "cards": [
+      {
+        "product": "trucker_cap_with_motif",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "applqued_twill_cap",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "cotton_twill_cap",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "cotton_cap_with_embroidery",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "cotton_twill_cap-pink",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "lyocell_blend_bucket_hat",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "twill_bucket_hats",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "nylon_bucket_hats",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/hoodie&sweatshirts.html",
+    "title": "HOODIES & SWEATSHIRTS | Obsidian Threads",
+    "source": "src/pages/item/hoodie&sweatshirts.html",
+    "cards": [
+      {
+        "product": "loose-fit_hooded_jacket-blue",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "oversize-fit_printed_hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose-fit_hooded_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose-fit_printed_hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "neoprene-effect-zip_up-hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "neoprene-effect_hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "neoprene-effect_hoodie-black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_zip_hoodie",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "neoprene-effect-fit-sweatshirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "quarter-zip_sweatshirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "contrast_stripe_sweatshirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "patch_crew_neak_sweatshirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/jackets.html",
+    "title": "JACKETS | Obsidian Threads",
+    "source": "src/pages/item/jackets.html",
+    "cards": [
+      {
+        "product": "tectured_technical_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "textured_zip_up_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "water_repellent_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_hooded_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "hooded_jacket_with_toggles",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "relaxed_fit_corduroy_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "jacket_with_faux_shearling",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_hooded_jacket_egg",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regular_fit_felted_jacket",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_cropped_fit_jacket",
+        "template": "cards/variant-07.html"
+      },
+      {
+        "product": "comfort_suit_blazer",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "slim_fit_single_breasted_jacket",
+        "template": "cards/variant-05.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/jeans.html",
+    "title": "JEANS | Obsidian Threads",
+    "source": "src/pages/item/jeans.html",
+    "cards": [
+      {
+        "product": "super_baggy_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "fairfax_baggy_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "fairfax_baggy_jeans_JEAN",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "collins_baggy_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "collins_baggy_jeans_JEAN",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy_fit_twisted-seam_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy_fit_jeans_JEAN",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "ballnoon_fit_jeans_with_twisted_seam",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "houston_loose_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy__jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "belted_relaxed_fit_jeans_white",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "striped_baggy_fit_jean",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "ballnoon_fit_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy_fit_twisted_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "baggy_wide_leg_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "jeans_ballnoon_fit",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "belted_relaxed_fit_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "washed_ballnoon_fit_jeans",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/jewelry.html",
+    "title": "JEWELRY | Obsidian Threads",
+    "source": "src/pages/item/jewelry.html",
+    "cards": [
+      {
+        "product": "ring",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-2"
+      },
+      {
+        "product": "5-packs-of_earrings",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "spike_detail_bracelet",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "spike_detail_necklace",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "2-packs-of_necklaces",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "2-packs-of_necklaces-silver",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/loafers.html",
+    "title": "LAOFERS | Obsidian Threads",
+    "source": "src/pages/item/loafers.html",
+    "cards": [
+      {
+        "product": "leather_penny_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "tassel_dress_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "chunky_fringed_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "tassel_dress_laofers_v2",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-3"
+      },
+      {
+        "product": "leather_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "tassel_laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "laofers_with_metal_buckle",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "laofers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/shirt.html",
+    "title": "T-SHIRT | Obsidian Threads",
+    "source": "src/pages/item/shirt.html",
+    "cards": [
+      {
+        "product": "geometric_jacquard_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regulaR-fit_jersey_resort_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regular-fit_lyocell-blend_resort_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regular-fit_boxy_poplin_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose-fit_poplin_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "slim-fit_polo_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "regular-fit_corduroy_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose-fit_flannel_shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/sneakers.html",
+    "title": "SNEAKERS | Obsidian Threads",
+    "source": "src/pages/item/sneakers.html",
+    "cards": [
+      {
+        "product": "canvas_sneaker",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneakers",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneakers_brown",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneakers_dark_brown",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneaker_brown_black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "sneakers_white_black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "canvas_sneaker_black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  },
+  {
+    "url": "item/t-shirt.html",
+    "title": "T-SHIRT | Obsidian Threads",
+    "source": "src/pages/item/t-shirt.html",
+    "cards": [
+      {
+        "product": "regular_fit_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "overside_fit_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_boxy_t-shirt",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_t-shirt_egg",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt-black",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt-blue",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt-white",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      },
+      {
+        "product": "loose_fit_printed_t-shirt-f1",
+        "template": "cards/variant-07.html",
+        "presentation": "listing-1"
+      }
+    ]
+  }
+]

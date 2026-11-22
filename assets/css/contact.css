@@ -40,11 +40,11 @@
   align-self: start;
   min-width: 0;
   padding: clamp(1.45rem, 3.5vw, 2.7rem);
-  color: var(--ink);
-  background: var(--wash);
+  color: var(--white);
+  background: var(--ink);
 }
 
-.contact-direct a:focus-visible { outline-color: var(--ink); }
+.contact-direct a:focus-visible { outline-color: var(--white); }
 .contact-byline { margin: .8rem 0 clamp(1.5rem, 3vw, 2.5rem); color: #ccc; }
 .contact-methods { display: grid; gap: 1rem; margin: 0; }
 .contact-methods dt {
@@ -80,10 +80,10 @@
   margin: 0;
   padding: .72rem .8rem;
   border-color: var(--line);
-  background: var(--wash);
+  background: #fafafa;
   transition: border-color .18s var(--ease), background-color .18s var(--ease);
 }
-#contact-message :is(input, textarea):focus { border-color: var(--ink); background: var(--paper); }
+#contact-message :is(input, textarea):focus { border-color: var(--ink); background: var(--white); }
 #contact-message textarea { min-height: 9rem; resize: vertical; }
 .contact-form-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem 1.2rem; }
 .contact-form-actions .shop-button { min-height: 48px; padding-inline: 1.1rem; }

@@ -4,6 +4,16 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      transfer:
+        description: Transfer method (SCP remains available for the assignment)
+        type: choice
+        options: [auto, rsync, scp]
+        default: auto
+      browser_tests:
+        description: Run the full Chromium interaction and responsive suite
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -26,18 +36,29 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install build and test tools
+        run: npm ci
+
       - name: Validate Website
         shell: bash
         run: |
           set -euo pipefail
-          test -f index.html
-          test -f assets/css/home.css
-          test -f assets/js/home.js
-          test -d category
-          test -d item
-          test -d product
-          test -d image
-          echo "Website files verified."
+          npm test
+          node scripts/deploy-manifest.mjs
+          bash scripts/test-deploy.sh
+          for file in assets/js/*.js scripts/*.mjs; do node --check "$file"; done
+
+      - name: Test browser interactions
+        if: github.event_name == 'workflow_dispatch' && inputs.browser_tests
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:browser
 
       - name: Configure SSH
         shell: bash
@@ -57,33 +78,23 @@ jobs:
 
           chmod 600 ~/.ssh/id_rsa ~/.ssh/known_hosts
 
-      - name: Deploy Website via SCP
+      - name: Deploy Website incrementally (SCP fallback)
         shell: bash
+        env:
+          TRANSFER_METHOD: ${{ inputs.transfer || 'auto' }}
         run: |
           set -euo pipefail
-
-          scp -r -P 22 \
-            -i ~/.ssh/id_rsa \
-            -o BatchMode=yes \
-            -o StrictHostKeyChecking=yes \
-            index.html assets category item product image \
-            Meng@139.180.153.97:/var/www/obsidian.threads/
-
-          echo "Website uploaded successfully."
+          bash scripts/deploy.sh "$TRANSFER_METHOD"
 
       - name: Verify Deployment
         shell: bash
         run: |
           set -euo pipefail
 
-          ssh -i ~/.ssh/id_rsa \
-            -o BatchMode=yes \
-            -o StrictHostKeyChecking=yes \
-            Meng@139.180.153.97 \
-            "test -f /var/www/obsidian.threads/index.html"
-
-          curl --fail --silent --show-error \
-            http://139.180.153.97:81/ \
-            -o /dev/null
-
+          node scripts/verify-http.mjs
           echo "CI/CD deployment successful."
+
+      - name: Remove SSH material
+        if: always()
+        shell: bash
+        run: rm -f ~/.ssh/id_rsa ~/.ssh/known_hosts

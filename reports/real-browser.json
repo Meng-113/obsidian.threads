@@ -1,0 +1,208 @@
+{
+  "mode": "Unmocked Chromium with original CDN photography, fonts and Bootstrap",
+  "pages": [
+    {
+      "route": "index.html",
+      "background": "rgb(255, 255, 255)",
+      "fonts": [
+        {
+          "state": "Roboto: unloaded",
+          "faces": 17
+        },
+        {
+          "state": "Roboto: loaded",
+          "faces": 1
+        },
+        {
+          "state": "Roboto Flex: unloaded",
+          "faces": 6
+        },
+        {
+          "state": "Special Gothic Expanded One: unloaded",
+          "faces": 2
+        },
+        {
+          "state": "Zalando Sans: unloaded",
+          "faces": 5
+        },
+        {
+          "state": "Zalando Sans: loaded",
+          "faces": 1
+        },
+        {
+          "state": "Cormorant Garamond: unloaded",
+          "faces": 9
+        },
+        {
+          "state": "Cormorant Garamond: loaded",
+          "faces": 1
+        }
+      ],
+      "loadedImages": 25,
+      "brokenImages": [
+        "https://image.hm.com/content/dam/global_campaigns/season_02/men/ms42e2/scroll/MS42E2-basic-oversized-LP1-top-CPD-16x9.jpg?imwidth=4800",
+        "https://image.hm.com/assets/hm/85/19/8519231992adb6334085381e1f6acf49c62d8163.jpg?imwidth=1536",
+        "https://image.hm.com/assets/hm/6d/58/6d5818e9a965e2df6957baaf54dcf53a75920e30.jpg?imwidth=1260",
+        "https://image.hm.com/content/dam/regional-local-activities/ix-il/season-02-2025/men/ILM%20Denim%20w37%202X3.jpg?imwidth=396",
+        "https://image.hm.com/content/dam/regional-local-activities/ix-il/season-02-2025/men/ILM%20Denim%20w37%202X3.jpg?imwidth=396",
+        "https://image.hm.com/assets/hm/6f/7a/6f7a5f2069928db5f7ffde9d6e82f223fe571a99.jpg?imwidth=512",
+        "https://image.hm.com/assets/hm/60/32/6032e0b9a520326bfe6309ae4781664aabcc2595.jpg?imwidth=1536",
+        "https://image.hm.com/assets/hm/96/fd/96fda74d953c16415d47e3b83bbf8a3c222783fc.jpg?imwidth=1536",
+        "https://image.hm.com/assets/hm/b2/91/b2911150169346220d6953d4fbb7dd598fe8f530.jpg?imwidth=1536"
+      ]
+    },
+    {
+      "route": "product/canvas_sneaker.html",
+      "background": "rgb(255, 255, 255)",
+      "fonts": [
+        {
+          "state": "Roboto: unloaded",
+          "faces": 16
+        },
+        {
+          "state": "Roboto: loaded",
+          "faces": 2
+        },
+        {
+          "state": "Roboto Flex: unloaded",
+          "faces": 6
+        },
+        {
+          "state": "Special Gothic Expanded One: unloaded",
+          "faces": 2
+        },
+        {
+          "state": "Zalando Sans: unloaded",
+          "faces": 6
+        },
+        {
+          "state": "Cormorant Garamond: unloaded",
+          "faces": 9
+        },
+        {
+          "state": "Cormorant Garamond: loaded",
+          "faces": 1
+        }
+      ],
+      "loadedImages": 3,
+      "brokenImages": [
+        "https://image.hm.com/assets/hm/eb/00/eb00d89104070c01af4e971d7c30f274d82759a4.jpg?imwidth=1536",
+        "https://image.hm.com/assets/hm/eb/00/eb00d89104070c01af4e971d7c30f274d82759a4.jpg?imwidth=1536",
+        "https://image.hm.com/assets/hm/b2/91/b2911150169346220d6953d4fbb7dd598fe8f530.jpg?imwidth=1536",
+        "https://image.hm.com/assets/hm/ae/2c/ae2c343c4ffbf96ed3d8cbcfed246598ff67cfd6.jpg?imwidth=1536",
+        "https://image.hm.com/assets/hm/eb/00/eb00d89104070c01af4e971d7c30f274d82759a4.jpg?imwidth=1536"
+      ],
+      "originalThumbnailLoaded": false
+    },
+    {
+      "route": "category/index-kh.html",
+      "background": "rgb(255, 255, 255)",
+      "fonts": [
+        {
+          "state": "Koulen: loaded",
+          "faces": 2
+        },
+        {
+          "state": "Siemreap: loaded",
+          "faces": 1
+        },
+        {
+          "state": "Roboto: unloaded",
+          "faces": 16
+        },
+        {
+          "state": "Roboto: loaded",
+          "faces": 2
+        },
+        {
+          "state": "Roboto Flex: unloaded",
+          "faces": 6
+        },
+        {
+          "state": "Special Gothic Expanded One: unloaded",
+          "faces": 2
+        },
+        {
+          "state": "Zalando Sans: unloaded",
+          "faces": 6
+        },
+        {
+          "state": "Cormorant Garamond: unloaded",
+          "faces": 9
+        },
+        {
+          "state": "Cormorant Garamond: loaded",
+          "faces": 1
+        }
+      ],
+      "loadedImages": 21,
+      "brokenImages": [
+        "https://image.hm.com/assets/hm/85/19/8519231992adb6334085381e1f6acf49c62d8163.jpg?imwidth=1536",
+        "https://image.hm.com/assets/hm/6d/58/6d5818e9a965e2df6957baaf54dcf53a75920e30.jpg?imwidth=1260",
+        "https://image.hm.com/content/dam/regional-local-activities/ix-il/season-02-2025/men/ILM%20Denim%20w37%202X3.jpg?imwidth=396"
+      ]
+    }
+  ],
+  "errors": [],
+  "badResponses": [],
+  "failedRequests": [
+    {
+      "url": "https://image.hm.com/assets/hm/6d/58/6d5818e9a965e2df6957baaf54dcf53a75920e30.jpg?imwidth=1260",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/85/19/8519231992adb6334085381e1f6acf49c62d8163.jpg?imwidth=1536",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/content/dam/regional-local-activities/ix-il/season-02-2025/men/ILM%20Denim%20w37%202X3.jpg?imwidth=396",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/60/32/6032e0b9a520326bfe6309ae4781664aabcc2595.jpg?imwidth=1536",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/content/dam/global_campaigns/season_02/men/ms42e2/scroll/MS42E2-basic-oversized-LP1-top-CPD-16x9.jpg?imwidth=4800",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/6f/7a/6f7a5f2069928db5f7ffde9d6e82f223fe571a99.jpg?imwidth=512",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/96/fd/96fda74d953c16415d47e3b83bbf8a3c222783fc.jpg?imwidth=1536",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/b2/91/b2911150169346220d6953d4fbb7dd598fe8f530.jpg?imwidth=1536",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/eb/00/eb00d89104070c01af4e971d7c30f274d82759a4.jpg?imwidth=1536",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/ae/2c/ae2c343c4ffbf96ed3d8cbcfed246598ff67cfd6.jpg?imwidth=1536",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/b2/91/b2911150169346220d6953d4fbb7dd598fe8f530.jpg?imwidth=1536",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/content/dam/regional-local-activities/ix-il/season-02-2025/men/ILM%20Denim%20w37%202X3.jpg?imwidth=396",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/85/19/8519231992adb6334085381e1f6acf49c62d8163.jpg?imwidth=1536",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://image.hm.com/assets/hm/6d/58/6d5818e9a965e2df6957baaf54dcf53a75920e30.jpg?imwidth=1260",
+      "error": "net::ERR_BLOCKED_BY_ORB"
+    }
+  ],
+  "passed": false,
+  "limitation": "External resource loads failed in unmocked Chromium; photography was preserved and the failures must not be reported as passing image tests."
+}

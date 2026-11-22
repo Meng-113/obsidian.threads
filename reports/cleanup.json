@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-23",
+  "filesRemoved": 626,
+  "bytesRemoved": 5224878,
+  "sourceFilesRemoved": [
+    "image/contact-mail.png",
+    "image/email.png",
+    "image/facebook.png",
+    "image/instagram.png",
+    "image/owner.jpg",
+    "image/telegram.png",
+    "image/viber.png",
+    "scripts/baseline.mjs",
+    "scripts/migrate-legacy.mjs",
+    "src/templates/heads/storefront-double-favicon.html"
+  ],
+  "reason": "Unused images checked against all source/assets; obsolete one-time migration tools have no callers; identical favicon head consolidated; old deployment snapshots, archives and test logs are generated leftovers.",
+  "kept": "All referenced templates, 114 products, 137 existing URLs including the belts compatibility redirect, build/test tools, baseline and regression screenshots, current site output and Git history.",
+  "generatedRemoved": {
+    "dist/deploy-527e0e168b2348128f067bf26e0f37b8": {
+      "files": 152,
+      "bytes": 1162595
+    },
+    "dist/deploy-8973797a1d1043b2a49af76fb0cb2e9a": {
+      "files": 151,
+      "bytes": 1171049
+    },
+    "dist/deploy-a51fbc76583d467bb55d1794a42430b7": {
+      "files": 152,
+      "bytes": 1162595
+    },
+    "dist/deploy-ab9e070679d94d9cb6f4973f3cafc731": {
+      "files": 152,
+      "bytes": 1162595
+    },
+    "dist/deployment-file-changes.txt": {
+      "files": 1,
+      "bytes": 1346
+    },
+    "dist/hm-image-audit.json": {
+      "files": 1,
+      "bytes": 30217
+    },
+    "dist/obsidian-threads-deploy.zip": {
+      "files": 1,
+      "bytes": 336090
+    },
+    "dist/deploy-test-output.txt": {
+      "files": 1,
+      "bytes": 121
+    },
+    "dist/deploy-test.log": {
+      "files": 1,
+      "bytes": 355
+    },
+    "dist/transfer-stats.txt": {
+      "files": 1,
+      "bytes": 111
+    },
+    "dist/deploy-files.txt": {
+      "files": 1,
+      "bytes": 4843
+    },
+    "dist/deploy-sha256.txt": {
+      "files": 1,
+      "bytes": 14875
+    },
+    "dist/http-verification.json": {
+      "files": 1,
+      "bytes": 73
+    }
+  }
+}

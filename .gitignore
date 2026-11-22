@@ -3,3 +3,9 @@
 .env
 .env.*
 *.pem
+node_modules/
+/test-results/
+/playwright-report/
+*.key
+id_rsa*
+id_ed25519*

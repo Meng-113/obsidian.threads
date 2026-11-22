@@ -52,15 +52,8 @@ export function setupBag() {
       const remove = button(kh ? 'ដកចេញ' : 'Remove', 'bag-remove', 'Remove ' + item.name);
       more.disabled = item.quantity === 99;
       [less, more, remove].forEach((control, controlIndex) => {
-        control.addEventListener('click', () => {
-          if (control === remove || (control === less && item.quantity === 1)) bag.splice(index, 1);
-          else item.quantity += control === more ? 1 : -1;
-          save();
-          play(amount, 'is-updated');
-          const nextRow = items.children[Math.min(index, bag.length - 1)];
-          const nextControl = nextRow?.querySelectorAll('button')[controlIndex];
-          (nextControl && !nextControl.disabled ? nextControl : nextRow?.querySelector('button') || select('.dialog-close', dialog)).focus();
-        });
+        control.dataset.bagIndex = index;
+        control.dataset.bagAction = controlIndex;
       });
       quantityControls.append(less, element('span', '', item.quantity), more, remove);
       details.append(link, element('p', '', item.size + ' · ' + formatPrice(item.price)), quantityControls);
@@ -69,6 +62,23 @@ export function setupBag() {
     });
     items.replaceChildren(...(rows.length ? rows : [element('p', 'bag-empty', kh ? 'កាបូបរបស់អ្នកនៅទទេ។' : 'Your bag is empty.')]));
   }
+
+  // One listener survives row replacement when quantities or storage change.
+  items.addEventListener('click', event => {
+    const control = event.target.closest('button[data-bag-action]');
+    if (!control || !items.contains(control) || control.disabled) return;
+    const index = Number(control.dataset.bagIndex);
+    const action = Number(control.dataset.bagAction);
+    const item = bag[index];
+    if (!item) return;
+    if (action === 2 || (action === 0 && item.quantity === 1)) bag.splice(index, 1);
+    else item.quantity += action === 1 ? 1 : -1;
+    save();
+    play(amount, 'is-updated');
+    const nextRow = items.children[Math.min(index, bag.length - 1)];
+    const nextControl = nextRow?.querySelectorAll('button')[action];
+    (nextControl && !nextControl.disabled ? nextControl : nextRow?.querySelector('button') || select('.dialog-close', dialog)).focus();
+  });
 
   function save() {
     try {

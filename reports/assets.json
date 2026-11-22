@@ -1,0 +1,19 @@
+{
+  "localImages": [
+    {
+      "path": "image/contact.png",
+      "bytes": 11296,
+      "sha256": "9da417d5c8c8d4ad96694b328204d414f00e2e34cd63e9029d0677241e8f4654"
+    },
+    {
+      "path": "image/photo-unavailable.svg",
+      "bytes": 306,
+      "sha256": "55cd69a65b46dacad582f392879ad6cdabe41bf86d3e2ba4bc6d86a9f8376325"
+    }
+  ],
+  "duplicates": [],
+  "unused": [],
+  "over500KB": [],
+  "repeatedExternalImages": 148,
+  "decision": "Keep referenced photography and icons. Seven verified unused local images were removed during cleanup; see reports/cleanup.json. External photography is audited separately and never replaced."
+}

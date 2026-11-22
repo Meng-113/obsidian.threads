@@ -22,7 +22,7 @@ html {
   padding: 0px 30px;
   display: flex;
   position: fixed;
-  background-color: var(--paper);
+  background-color: white;
   top: 0;
   z-index: 100;
 }
@@ -54,7 +54,7 @@ html {
   transition: 0.3s;
 }
 .navbar-items ul li a:hover {
-  color: var(--ink);
+  color: black;
   transition: 0.3s;
 }
 .icon {
@@ -116,7 +116,7 @@ html {
   font-size: 40px;
   font-family: 'Zalando Sans', sans-serif;
   font-weight: bold;
-  color: var(--ink);
+  color: black;
 }
 
 .bestseller-items {
@@ -152,7 +152,7 @@ html {
 }
 .product-info a {
   text-decoration: none;
-  color: var(--ink);
+  color: black;
 }
 .product-info a:hover {
   color: silver;
@@ -186,7 +186,7 @@ html {
 }
 .featured-categories-item a {
   text-decoration: none;
-  color: var(--ink);
+  color: black;
   font-family: 'Zalando Sans', sans-serif;
   margin-top: 20px;
   font-size: 17px;
@@ -205,7 +205,7 @@ html {
 .shop-all .shop-all-link {
   width: 200px;
   height: 50px;
-  background-color: var(--ink);
+  background-color: black;
   color: white;
   font-size: 18px;
   font-family: 'Zalando Sans', sans-serif;
@@ -274,7 +274,7 @@ html {
 }
 .sidebar-collection ul li a {
   text-decoration: none;
-  color: var(--muted);
+  color: #333;
   font-size: 16px;
 }
 .sidebar-collection ul li a:hover {
@@ -290,7 +290,7 @@ html {
 }
 .img-container a {
   text-decoration: none;
-  color: var(--ink);
+  color: black;
   font-family: 'Zalando Sans', sans-serif;
   font-size: 15px;
 }
@@ -331,7 +331,7 @@ html {
   margin-top: 30px;
 }
 .testimonials-item {
-  background: var(--paper);
+  background: #fff;
   border-radius: 10px;
   padding: 20px;
   width: 300px;
@@ -361,7 +361,7 @@ html {
   }
   #menu-btn {
     display: block;
-    color: var(--ink);
+    color: black;
     text-decoration: none;
     margin-left: 10px;
   }
@@ -424,7 +424,7 @@ html {
   }
   .featured-categories-item a {
     text-decoration: none;
-    color: var(--ink);
+    color: black;
     font-family: 'Zalando Sans', sans-serif;
     font-size: 20px;
   }
@@ -442,7 +442,7 @@ html {
   .shop-all .shop-all-link {
     width: 200px;
     height: 50px;
-    background-color: var(--ink);
+    background-color: black;
     color: white;
     font-size: 18px;
     font-family: 'Zalando Sans', sans-serif;
@@ -494,7 +494,7 @@ html {
   }
   .sidebar-collection ul li a {
     text-decoration: none;
-    color: var(--muted);
+    color: #333;
     font-size: 16px;
   }
   .sidebar-collection ul li a:hover {
@@ -518,7 +518,7 @@ html {
   }
   #menu-btn {
     display: block;
-    color: var(--ink);
+    color: black;
     text-decoration: none;
     margin-left: 10px;
   }
@@ -654,7 +654,7 @@ html {
   }
   .sidebar-collection ul li a {
     text-decoration: none;
-    color: var(--muted);
+    color: #333;
     font-size: 16px;
   }
   .sidebar-collection ul li a:hover {
@@ -692,7 +692,7 @@ html {
 }
 
 #carouselExampleAutoplaying .image-unavailable {
-  background: var(--paper);
+  background: var(--ink);
 }
 
 #carouselExampleAutoplaying .image-unavailable img {
@@ -732,8 +732,8 @@ html {
   padding: .35rem .55rem;
   border: 1px solid #222;
   border-radius: .25rem;
-  background: var(--paper);
-  color: var(--ink);
+  background: white;
+  color: #222;
   font: 600 .85rem/1.1 'Roboto', sans-serif;
   white-space: nowrap;
 }

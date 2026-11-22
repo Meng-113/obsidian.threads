@@ -19,7 +19,7 @@
 html:has(.storefront-dialog[open]) { overflow: hidden; }
 .dialog-header, .bag-total { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; border-bottom: 1px solid var(--line); }
 .dialog-header h2 { margin: 0; font-size: 1.6rem; font-weight: 750; }
-.dialog-close, .bag-quantity button { min-width: 44px; min-height: 44px; background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
+.dialog-close, .bag-quantity button { min-width: 44px; min-height: 44px; background: var(--white); border: 1px solid var(--line); }
 .dialog-close { font-size: 1.4rem; line-height: 1; }
 .bag-items { overflow: auto; padding: 0 1.25rem; flex: 1; }
 .bag-empty { padding: 1rem 0; }

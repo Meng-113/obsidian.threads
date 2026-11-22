@@ -1,56 +1,76 @@
-# Obsidian Threads
+﻿# Obsidian Threads
 
-Obsidian Threads is a static fashion storefront built with HTML, CSS, and JavaScript. It needs no build step or package installation.
+A static HTML/CSS/JavaScript storefront. Node.js generates the publishable website from shared templates and product data; Nginx serves the result without Node or a backend.
 
 ## Run locally
 
-1. Open the repository folder in VS Code.
-2. Start **Live Server** from `index.html` or click **Go Live**.
-3. Open [http://127.0.0.1:5500/index.html](http://127.0.0.1:5500/index.html) if a browser tab doesn't open. Use the port shown in VS Code if Live Server chooses another one.
-
-Serve the site over HTTP so the browser can load its JavaScript modules.
-
-## Deploy to Vultr
-
-From the project folder in a PowerShell terminal on Windows, with Node.js 20+ and OpenSSH installed:
+Use Node.js 24 LTS (22 or newer is supported):
 
 ```powershell
-& (Get-Process -Id $PID).Path -NoProfile -ExecutionPolicy RemoteSigned -File .\deploy.ps1
+npm.cmd ci
+npm.cmd run dev
 ```
 
-Use the existing SSH identity and trusted host entry for `Meng@139.180.153.97`. The script uses SCP to upload a clean staging directory, then publishes the staged files into `/var/www/obsidian.threads`. It sets the site directories to `0755`, publishes files as `0644`, and verifies the status, MIME type, and bytes of every deployed file at [the live site](http://139.180.153.97:81/). It leaves unrelated files and Nginx configuration alone. Add `-PrepareOnly` to stage a clean directory without connecting.
+Open http://127.0.0.1:5510/. On Windows, `npm.cmd` avoids PowerShell execution-policy restrictions. On macOS/Linux or Git Bash, use `npm`. The server publishes only `dist/site`, with correct module MIME types and ordinary file-based URLs. Rebuild and restart after source edits; this server does not watch files.
 
-The original upload set the asset and page directories to `0500`. Nginx's `www-data` workers could read the homepage but could not traverse those directories. The existing port 81 server block, website root, and `try_files $uri $uri/ =404` are appropriate for this site. Keep the normal Nginx MIME mappings enabled in the `http` configuration. The script attempts `nginx -t` and does not reload Nginx for static file updates.
+For VS Code Live Server, first run `npm.cmd run build`, then open `dist/site/index.html` with Live Server. The old root HTML files are now generated output.
 
-Nginx also reported a duplicate port 81 server name because `obsidian-threads~` is in `/etc/nginx/sites-enabled/` alongside the intended configuration. If you clean up that warning, keep the backup outside `sites-enabled`, run `sudo /usr/sbin/nginx -t`, then reload Nginx only after the test passes.
+## Edit products and pages
 
-If the SSH user needs to enter a sudo password for the configuration test, run it interactively:
+- `src/data/products.json`: 114 distinct product records, keyed by the original URL slug. Names, decimal price strings, member prices, original photos, categories, collections, gallery layout, size preset, and listing presentation variants live here. Similar filenames remain distinct records. No product descriptions were invented.
+- `src/data/pages.json`: route, title, ordered product-card IDs, card template, and presentation IDs. All product information lives in `products.json`. Existing listings sometimes use a different photo, capitalization, or price; named `presentations` preserve those differences there. Change a product's base details, then review any presentation variants for that product.
+- `src/templates/products/`: shared sized and one-size product-detail layouts.
+- `src/templates/`: shared document heads, headers, footers, category tabs, homepage menus, card variants, gallery arrangements, and size presets. Numbered variants preserve real differences in the original markup.
+- `src/pages/`: 23 unique homepage, collection, contact, language, and compatibility page compositions. `{{> path.html}}` includes a shared template; `{{card0}}` selects a card from the page data.
+- `assets/css/` and `assets/js/`: responsive styling and browser interactions. The white theme is preserved.
+- `image/`: the two referenced local assets. Seven verified unused originals were removed during cleanup; the builder also excludes any future unreferenced images.
+- `scripts/`: build, validation, audit, server, browser, and deployment tools.
+- `reports/`: compact audit evidence, measurements, and the full file-change list.
+- `dist/site/`: reproducible publishable output. Old deployment copies and archives were removed. The migration baseline, regression screenshots and test fixtures are ignored and never uploaded.
+
+`renderPage()` loops through page selections to render cards. `renderProduct()` selects records by slug and applies shared detail/gallery/size templates. All 137 existing HTML URLs remain physical files, so direct navigation, search indexing, and Nginx refreshes work without rewrite rules or JavaScript redirects. The pre-existing desktop-named belts compatibility redirect is also retained. Existing runtime JavaScript continues to provide filtering, sorting, galleries, languages, menus, and the persistent shopping bag.
+
+## Validate
 
 ```powershell
-ssh -t -p 22 Meng@139.180.153.97 "sudo /usr/sbin/nginx -t"
+npm.cmd test
+npm.cmd run test:deploy
+npx.cmd playwright install chromium
+npm.cmd run test:browser
+node scripts/browser-real.mjs
+npm.cmd run audit:assets
+npm.cmd run audit:network
+node scripts/measure.mjs
 ```
 
-Pass `-RequireNginxTest` when the deployment account can run that test without prompting and you want it to block deployment on failure. If using a manual upload instead, keep the full staged directory structure and set the published directories and files to the modes above.
+`test:deploy` needs Git Bash on Windows or Bash on Linux. It uses exported test doubles and makes no server connections. `test:browser` uses real Chromium with deterministic external image/font fixtures and the actual Bootstrap script/styles for comparisons. When `dist/baseline` exists, it compares 14 desktop/mobile screenshots and all page structures against the pre-migration site. `browser-real.mjs` separately checks representative pages with unmocked CDN photos and fonts. Detailed screenshots and large audit inventories stay in ignored `dist/`.
 
-## GitHub Actions
+`npm test` builds every route, checks local links, anchors, stylesheet/module dependencies, template fields, and manifest integrity. Structural comparison deliberately allows nonvisual image loading/decoding hints. For deliberate future catalog or design edits, `npm.cmd test -- --skip-baseline` skips the migration snapshot comparison while retaining link, schema, and manifest checks. The optional network audit performs read-only HTTP requests; it is not a production deployment.
 
-Commit the source, including `assets/`, `deploy.ps1`, `scripts/`, and `.github/workflows/deploy-vultr.yml`. The workflow runs on pushes to `main` and uses the same upload and verification steps. In the repository's `production` environment, configure:
+## GitHub Actions deployment
 
-- `VULTR_SSH_PRIVATE_KEY` — the private key for an authorized deployment identity. Keep it in the secret store.
-- `VULTR_KNOWN_HOSTS` — the server's verified OpenSSH known-host entry. Obtain it from an already trusted connection or verify it against the host key fingerprint in the Vultr console.
+The existing `.github/workflows/deploy.yml` still runs on pushes to `main`, uses the `production` environment, authenticates as `Meng@139.180.153.97`, and publishes to `/var/www/obsidian.threads` on port 81. Keep the existing environment secrets `SSH_PRIVATE_KEY` and `KNOWN_HOSTS`. Host verification remains mandatory.
 
-The workflow requires the webroot and existing site files to be owned by the deployment user. Restrict the production environment to `main`. Do not commit keys or copy them into the website directory.
+The workflow installs locked development dependencies, builds and validates the complete output, and uploads only the validated `dist/site` manifest. It checks for rsync on both the runner and Vultr before selecting it. Checksums avoid resending unchanged files when fresh checkouts or builds change timestamps. Existing ownership and permissions are retained; new rsync files use server umask 022. There is no `--delete` or automatic server cleanup. Files excluded from the new manifest can remain on the existing server harmlessly until separately reviewed.
 
-## Project layout
+If rsync is unavailable, the workflow falls back to the existing full SCP approach. In Actions > Run workflow, choose `transfer: scp` when the assignment requires SCP, or `rsync` to require rsync explicitly. The optional `browser_tests` input runs the comprehensive Chromium suite before SSH configuration. Routine pushes run the local link/data/manifest checks and offline deployment tests.
 
-| Path | Purpose |
-| --- | --- |
-| `index.html` | English homepage |
-| `category/` | Main collections, Khmer homepage, and contact page |
-| `item/` | Collection listings and featured products |
-| `product/` | Product details, prices, sizes, and photos |
-| `assets/css/` | Shared storefront styles and contact page styles |
-| `assets/js/` | Shared interface helpers, navigation, catalog interactions, and bag logic |
-| `image/` | Local photos and icons |
+Real transfer statistics and elapsed seconds are written to the GitHub job summary. After upload, SSH verifies the SHA-256 of every published file, and HTTP verification checks every deployed URL, MIME type and exact file content. Authentication, transfer, checksum, and HTTP failures fail the job. No `deploy.ps1`, Nginx change, self-hosted runner, database, or application server is required.
 
-Edit product details in `product/` and update any corresponding cards in `index.html`, `category/`, or `item/`. The bag saves to browser storage. The contact form opens a draft in the visitor's email app.
+## Commit and publish
+
+Review the complete refactor first:
+
+```powershell
+git diff --stat
+npm.cmd test
+npm.cmd run test:deploy
+git add -A
+git diff --cached --stat
+git commit -m "Generate static storefront from shared data and optimize deployment"
+git push origin main
+```
+
+The push triggers production deployment. No commit or push is performed by the refactoring tools. For a manual deployment from a trusted Bash environment with the existing SSH identity and known-host entry, build and validate first, then run `bash scripts/deploy.sh auto` (or `scp`) and `node scripts/verify-http.mjs`.
+
+See [the refactoring report](reports/refactoring.md), [measurements](reports/metrics.json), and [file changes](reports/file-changes.json) for results and limitations.

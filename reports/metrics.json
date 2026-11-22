@@ -1,0 +1,48 @@
+{
+  "measurement": "Raw file bytes; maintained source excludes generated audit reports, ignored dist, node_modules and IDE/Git files. Baseline had no audit reports. No wire-byte or production timing claims.",
+  "before": {
+    "sourceFiles": 162,
+    "sourceBytes": 1335588,
+    "deployableFiles": 159,
+    "deployableBytes": 1329309
+  },
+  "after": {
+    "sourceFiles": 106,
+    "sourceBytes": 377648,
+    "deployableFiles": 152,
+    "deployableBytes": 898308
+  },
+  "reductionPercent": {
+    "sourceBytes": 71.72,
+    "deploymentBytes": 32.42
+  },
+  "checksumSimulation": {
+    "note": "Content-manifest simulation, not an rsync benchmark. SSH/protocol overhead excluded.",
+    "unchanged": {
+      "files": 0,
+      "contentBytes": 0
+    },
+    "singleCssEdit": {
+      "files": 1,
+      "contentBytes": 947,
+      "paths": [
+        "assets/css/theme.css"
+      ]
+    },
+    "oldScpFullUploadBytes": 1329309,
+    "optimizedScpFullUploadBytes": 898308
+  },
+  "timing": {
+    "before": null,
+    "after": null,
+    "reason": "No authenticated Vultr SSH identity is available locally. The workflow records real rsync statistics and elapsed transfer seconds on its next production run."
+  },
+  "auditReports": {
+    "files": 10,
+    "bytes": 38915
+  },
+  "repositoryIncludingReports": {
+    "files": 116,
+    "bytes": 416563
+  }
+}
