@@ -1,17 +1,22 @@
 :root {
-  color-scheme: light;
-  accent-color: #000;
-  --ink: #000;
-  --paper: #fff;
+  color-scheme: dark;
+  accent-color: #fff;
+  --ink: #fff;
+  --paper: #000;
   --white: #fff;
-  --muted: #555;
-  --line: #d8d8d8;
-  --wash: #f2f2f2;
+  --bs-body-bg: #000;
+  --bs-body-color: #fff;
+  --bs-emphasis-color: #fff;
+  --muted: #bdbdbd;
+  --line: #383838;
+  --wash: #171717;
   --ease: cubic-bezier(.2, .75, .25, 1);
 }
 
+body { background: var(--paper); color: var(--ink); }
+
 a { color: inherit; }
-::selection { color: var(--white); background: var(--ink); }
+::selection { color: var(--paper); background: var(--ink); }
 
 :focus-visible {
   outline: 2px solid var(--ink);
@@ -29,3 +34,7 @@ a { color: inherit; }
     scale: .96;
   }
 }
+
+/* Keep image controls visible against the dark page and navigation. */
+.navbar .contact-link img, .offcanvas .btn-close { filter: invert(1); }
+.button-up img { background: #fff; border-radius: 50%; }
