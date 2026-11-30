@@ -20,7 +20,7 @@ const report = {
   after: { sourceFiles: maintained.length, sourceBytes, deployableFiles: deployment.length, deployableBytes: deployBytes },
   reductionPercent: { sourceBytes: Number((100 * (1 - sourceBytes / baseline.sourceBytes)).toFixed(2)), deploymentBytes: Number((100 * (1 - deployBytes / baseline.deployableBytes)).toFixed(2)) },
   checksumSimulation: { note: 'Content-manifest simulation, not an rsync benchmark. SSH/protocol overhead excluded.', unchanged: { files: 0, contentBytes: 0 }, singleCssEdit: { files: different.length, contentBytes: different.reduce((sum, file) => sum + file.bytes, 0), paths: different.map(file => file.path) }, oldScpFullUploadBytes: baseline.deployableBytes, optimizedScpFullUploadBytes: deployBytes },
-  timing: { before: null, after: null, reason: 'No authenticated Vultr SSH identity is available locally. The workflow records real rsync statistics and elapsed transfer seconds on its next production run.' }
+  timing: { before: null, after: null, reason: 'Production SSH was not part of this local measurement. The workflow records real rsync statistics and elapsed transfer seconds on its next production run.' }
 };
 const otherAuditBytes = auditFiles.filter(file => file !== 'reports/metrics.json').reduce((sum, file) => sum + fs.statSync(path.join(root, file)).size, 0);
 report.auditReports = { files: auditFiles.length, bytes: otherAuditBytes };

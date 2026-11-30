@@ -24,17 +24,23 @@ concurrency:
 
 jobs:
   deploy:
-    name: Deploy to Vultr
-    runs-on: ubuntu-latest
+    name: Deploy to production server
     environment:
       name: production
-      url: http://139.180.153.97:81/
+      url: ${{ steps.verify.outputs.site_url }}
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
 
     steps:
-      - name: Checkout Repository
+      - name: Checkout repository
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+
+      - name: List files in the repository
+        run: ls -ls
 
       - name: Set up Node.js
         uses: actions/setup-node@v6
@@ -42,13 +48,10 @@ jobs:
           node-version: '24'
           cache: npm
 
-      - name: Install build and test tools
-        run: npm ci
-
       - name: Validate Website
-        shell: bash
         run: |
           set -euo pipefail
+          npm ci
           npm test
           node scripts/deploy-manifest.mjs
           bash scripts/test-deploy.sh
@@ -60,41 +63,41 @@ jobs:
           npx playwright install --with-deps chromium
           npm run test:browser
 
-      - name: Configure SSH
-        shell: bash
+      - name: Deploy frontend to web server
         env:
+          SSH_HOST: ${{ vars.SSH_HOST }}
+          SSH_PORT: ${{ vars.SSH_PORT }}
+          SSH_USER: ${{ vars.SSH_USER }}
+          DEPLOY_PATH: ${{ vars.DEPLOY_PATH }}
+          SITE_URL: ${{ vars.SITE_URL }}
           SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
           KNOWN_HOSTS: ${{ secrets.KNOWN_HOSTS }}
-        run: |
-          set -euo pipefail
-          : "${SSH_PRIVATE_KEY:?Missing SSH_PRIVATE_KEY}"
-          : "${KNOWN_HOSTS:?Missing KNOWN_HOSTS}"
-
-          mkdir -p ~/.ssh
-          chmod 700 ~/.ssh
-
-          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
-          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
-
-          chmod 600 ~/.ssh/id_rsa ~/.ssh/known_hosts
-
-      - name: Deploy Website incrementally (SCP fallback)
-        shell: bash
-        env:
           TRANSFER_METHOD: ${{ inputs.transfer || 'auto' }}
         run: |
           set -euo pipefail
+          : "${SITE_URL:?Missing production variable SITE_URL}"
+          node -e 'if (!["http:", "https:"].includes(new URL(process.env.SITE_URL).protocol)) throw new Error("SITE_URL must use HTTP or HTTPS.");'
+          : "${SSH_PRIVATE_KEY:?Missing SSH_PRIVATE_KEY}"
+          : "${KNOWN_HOSTS:?Missing KNOWN_HOSTS}"
+
+          umask 077
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          trap 'rm -f -- ~/.ssh/id_rsa ~/.ssh/known_hosts' EXIT
+
+          printf '%s\n' "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/id_rsa
+          printf '%s\n' "$KNOWN_HOSTS" | tr -d '\r' > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/id_rsa ~/.ssh/known_hosts
+          unset SSH_PRIVATE_KEY KNOWN_HOSTS
           bash scripts/deploy.sh "$TRANSFER_METHOD"
 
       - name: Verify Deployment
-        shell: bash
+        id: verify
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
         run: |
           set -euo pipefail
-
-          node scripts/verify-http.mjs
+          : "${SITE_URL:?Missing production variable SITE_URL}"
+          node scripts/verify-http.mjs "$SITE_URL"
+          printf 'site_url=%s\n' "$(node -p 'new URL(process.env.SITE_URL).href')" >> "$GITHUB_OUTPUT"
           echo "CI/CD deployment successful."
-
-      - name: Remove SSH material
-        if: always()
-        shell: bash
-        run: rm -f ~/.ssh/id_rsa ~/.ssh/known_hosts

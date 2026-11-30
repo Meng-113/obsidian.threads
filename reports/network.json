@@ -1,6 +1,6 @@
 {
   "date": "2026-11-23",
-  "note": "HEAD checks; a CDN refusal or timeout does not prove an image is missing for normal browser visitors. Public Vultr checks inspect the existing deployed version, not this unpushed refactor. Preconnect origin URLs are excluded from resource failures.",
+  "note": "HEAD checks; a CDN refusal or timeout does not prove an image is missing for normal browser visitors. Public server checks inspect the existing deployed version, not this unpushed refactor. Preconnect origin URLs are excluded from resource failures.",
   "checked": 439,
   "statuses": {
     "200": 439

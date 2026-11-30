@@ -35,7 +35,7 @@
   "timing": {
     "before": null,
     "after": null,
-    "reason": "No authenticated Vultr SSH identity is available locally. The workflow records real rsync statistics and elapsed transfer seconds on its next production run."
+    "reason": "An authenticated production SSH session was unavailable during the refactor audit. The workflow records real rsync statistics and elapsed transfer seconds on its next production run."
   },
   "auditReports": {
     "files": 10,

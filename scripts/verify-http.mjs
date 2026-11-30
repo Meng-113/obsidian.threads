@@ -1,7 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { root, hash, write } from './lib.mjs';
-const base = process.argv[2] || 'http://139.180.153.97:81/';
+const siteUrl = process.argv[2] || process.env.SITE_URL;
+if (!siteUrl) throw new Error('Pass a website URL or set SITE_URL.');
+const base = new URL(siteUrl);
+if (!['http:', 'https:'].includes(base.protocol)) throw new Error('The website URL must use HTTP or HTTPS.');
+if (!base.pathname.endsWith('/')) base.pathname += '/';
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'dist/manifest.json')));
 let next = 0;
 const failures = [];
@@ -18,6 +22,6 @@ await Promise.all(Array.from({ length: 6 }, async () => {
     } catch (error) { failures.push({ file: file.path, error: error.message }); }
   }
 }));
-write(path.join(root, 'dist/http-verification.json'), { base, files: manifest.length, failures });
+write(path.join(root, 'dist/http-verification.json'), { base: base.href, files: manifest.length, failures });
 console.log(`HTTP verified ${manifest.length - failures.length}/${manifest.length} files, including every legacy product URL.`);
 if (failures.length) { console.error(failures); process.exitCode = 1; }

@@ -24,7 +24,7 @@ for (const route of ['', 'category/clothing.html', 'category/shoes.html', 'categ
     live.push({ url, status: response.status, bytes: Buffer.byteLength(body), type: response.headers.get('content-type') });
   } catch (error) { live.push({ url, error: error.cause?.code || error.message }); }
 }
-const report = { date: '2026-11-23', note: 'HEAD checks; a CDN refusal or timeout does not prove an image is missing for normal browser visitors. Public Vultr checks inspect the existing deployed version, not this unpushed refactor.', checked: results.length, statuses: Object.fromEntries([...Map.groupBy(results, result => result.status || result.error)].map(([status, values]) => [status, values.length])), live, results };
+const report = { date: '2026-11-23', note: 'HEAD checks; a CDN refusal or timeout does not prove an image is missing for normal browser visitors. Public server checks inspect the existing deployed version, not this unpushed refactor.', checked: results.length, statuses: Object.fromEntries([...Map.groupBy(results, result => result.status || result.error)].map(([status, values]) => [status, values.length])), live, results };
 write(path.join(root, 'dist/audit/network-full.json'), report);
 write(path.join(root, 'reports/network.json'), { ...report, results: undefined, failures: results.filter(result => result.status !== 200) });
 console.log({ checked: report.checked, statuses: report.statuses, live });

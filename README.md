@@ -49,9 +49,19 @@ node scripts/measure.mjs
 
 ## GitHub Actions deployment
 
-The existing `.github/workflows/deploy.yml` still runs on pushes to `main`, uses the `production` environment, authenticates as `Meng@139.180.153.97`, and publishes to `/var/www/obsidian.threads` on port 81. Keep the existing environment secrets `SSH_PRIVATE_KEY` and `KNOWN_HOSTS`. Host verification remains mandatory.
+The workflow runs on pushes to `main` and uses the `production` GitHub Actions environment. Open **Settings → Environments → production** and add these under **Environment variables** before pushing the updated workflow.
 
-The workflow installs locked development dependencies, builds and validates the complete output, and uploads only the validated `dist/site` manifest. It checks for rsync on both the runner and Vultr before selecting it. Checksums avoid resending unchanged files when fresh checkouts or builds change timestamps. Existing ownership and permissions are retained; new rsync files use server umask 022. There is no `--delete` or automatic server cleanup. Files excluded from the new manifest can remain on the existing server harmlessly until separately reviewed.
+| Name | Value |
+| --- | --- |
+| `SSH_HOST` | `139.180.153.97` |
+| `SSH_PORT` | `22` |
+| `SSH_USER` | `Meng` |
+| `DEPLOY_PATH` | `/var/www/obsidian.threads` |
+| `SITE_URL` | `http://139.180.153.97:81/` |
+
+Keep the existing `SSH_PRIVATE_KEY` and `KNOWN_HOSTS` under **Environment secrets**. The workflow reads configuration variables through `vars` and SSH credentials through `secrets`. Host verification remains mandatory.
+
+The workflow installs locked development dependencies, builds and validates the complete output, and uploads only the validated `dist/site` manifest. It checks for rsync on both the runner and production server before selecting it. Checksums avoid resending unchanged files when fresh checkouts or builds change timestamps. Existing ownership and permissions are retained; new rsync files use server umask 022. There is no `--delete` or automatic server cleanup. Files excluded from the new manifest can remain on the existing server harmlessly until separately reviewed.
 
 If rsync is unavailable, the workflow falls back to the existing full SCP approach. In Actions > Run workflow, choose `transfer: scp` when the assignment requires SCP, or `rsync` to require rsync explicitly. The optional `browser_tests` input runs the comprehensive Chromium suite before SSH configuration. Routine pushes run the local link/data/manifest checks and offline deployment tests.
 
@@ -71,6 +81,11 @@ git commit -m "Generate static storefront from shared data and optimize deployme
 git push origin main
 ```
 
-The push triggers production deployment. No commit or push is performed by the refactoring tools. For a manual deployment from a trusted Bash environment with the existing SSH identity and known-host entry, build and validate first, then run `bash scripts/deploy.sh auto` (or `scp`) and `node scripts/verify-http.mjs`.
+The push triggers production deployment. No commit or push is performed by the refactoring tools. For a manual deployment from a trusted Bash environment with the existing SSH identity and known-host entry, build and validate first, then export the values from the table above and run:
+
+```bash
+bash scripts/deploy.sh auto
+node scripts/verify-http.mjs "$SITE_URL"
+```
 
 See [the refactoring report](reports/refactoring.md), [measurements](reports/metrics.json), and [file changes](reports/file-changes.json) for results and limitations.
