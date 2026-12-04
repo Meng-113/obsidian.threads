@@ -1,4 +1,4 @@
-﻿# Obsidian Threads
+# Obsidian Threads
 
 A static HTML/CSS/JavaScript storefront. Node.js generates the publishable website from shared templates and product data; Nginx serves the result without Node or a backend.
 
@@ -24,28 +24,18 @@ For VS Code Live Server, first run `npm.cmd run build`, then open `dist/site/ind
 - `src/pages/`: 23 unique homepage, collection, contact, language, and compatibility page compositions. `{{> path.html}}` includes a shared template; `{{card0}}` selects a card from the page data.
 - `assets/css/` and `assets/js/`: responsive styling and browser interactions. The white theme is preserved.
 - `image/`: the two referenced local assets. Seven verified unused originals were removed during cleanup; the builder also excludes any future unreferenced images.
-- `scripts/`: build, validation, audit, server, browser, and deployment tools.
-- `reports/`: compact audit evidence, measurements, and the full file-change list.
-- `dist/site/`: reproducible publishable output. Old deployment copies and archives were removed. The migration baseline, regression screenshots and test fixtures are ignored and never uploaded.
+- `scripts/`: three required build helpers (`build.mjs`, `render.mjs`, `lib.mjs`) and one local preview helper (`serve.mjs`).
+- `dist/site/`: generated HTML, CSS, JavaScript and images ready for deployment. This output is ignored by Git and recreated by the build.
 
 `renderPage()` loops through page selections to render cards. `renderProduct()` selects records by slug and applies shared detail/gallery/size templates. All 137 existing HTML URLs remain physical files, so direct navigation, search indexing, and Nginx refreshes work without rewrite rules or JavaScript redirects. The pre-existing desktop-named belts compatibility redirect is also retained. Existing runtime JavaScript continues to provide filtering, sorting, galleries, languages, menus, and the persistent shopping bag.
 
-## Validate
+## Build
 
 ```powershell
-npm.cmd test
-npm.cmd run test:deploy
-npx.cmd playwright install chromium
-npm.cmd run test:browser
-node scripts/browser-real.mjs
-npm.cmd run audit:assets
-npm.cmd run audit:network
-node scripts/measure.mjs
+npm.cmd run build
 ```
 
-`test:deploy` needs Git Bash on Windows or Bash on Linux. It uses exported test doubles and makes no server connections. `test:browser` uses real Chromium with deterministic external image/font fixtures and the actual Bootstrap script/styles for comparisons. When `dist/baseline` exists, it compares 14 desktop/mobile screenshots and all page structures against the pre-migration site. `browser-real.mjs` separately checks representative pages with unmocked CDN photos and fonts. Detailed screenshots and large audit inventories stay in ignored `dist/`.
-
-`npm test` builds every route, checks local links, anchors, stylesheet/module dependencies, template fields, and manifest integrity. Structural comparison deliberately allows nonvisual image loading/decoding hints. For deliberate future catalog or design edits, `npm.cmd test -- --skip-baseline` skips the migration snapshot comparison while retaining link, schema, and manifest checks. The optional network audit performs read-only HTTP requests; it is not a production deployment.
+This generates all 137 HTML routes and copies the required CSS, JavaScript and images into `dist/site/`. Keep the three build scripts: the product pages are generated from JSON and shared templates. `serve.mjs` supports `npm.cmd run dev`. The separate audit, test and deployment scripts have been removed.
 
 ## GitHub Actions deployment
 
@@ -57,15 +47,14 @@ The workflow runs on pushes to `main` and uses the `production` GitHub Actions e
 | `SSH_PORT` | `22` |
 | `SSH_USER` | `Meng` |
 | `DEPLOY_PATH` | `/var/www/obsidian.threads` |
-| `SITE_URL` | `http://139.180.153.97:81/` |
 
 Keep the existing `SSH_PRIVATE_KEY` and `KNOWN_HOSTS` under **Environment secrets**. The workflow reads configuration variables through `vars` and SSH credentials through `secrets`. Host verification remains mandatory.
 
-The workflow installs locked development dependencies, builds and validates the complete output, and uploads only the validated `dist/site` manifest. It checks for rsync on both the runner and production server before selecting it. Checksums avoid resending unchanged files when fresh checkouts or builds change timestamps. Existing ownership and permissions are retained; new rsync files use server umask 022. There is no `--delete` or automatic server cleanup. Files excluded from the new manifest can remain on the existing server harmlessly until separately reviewed.
+The simplified workflow follows the classroom example: checkout, list files, build the website, then deploy directly using SCP inside `deploy.yml`. It uploads only `dist/site/index.html`, `assets/`, `category/`, `item/`, `product/`, and `image/` to `DEPLOY_PATH`. The build runs `npm ci` followed by `npm run build`.
 
-If rsync is unavailable, the workflow falls back to the existing full SCP approach. In Actions > Run workflow, choose `transfer: scp` when the assignment requires SCP, or `rsync` to require rsync explicitly. The optional `browser_tests` input runs the comprehensive Chromium suite before SSH configuration. Routine pushes run the local link/data/manifest checks and offline deployment tests.
+The workflow builds and uploads only, following the screenshot's simple SCP approach. It has no HTTP verification or browser-test step. It keeps SSH host verification enabled through `KNOWN_HOSTS`, removes its temporary SSH key after SCP, and does not delete server files. Check the public website manually after deployment.
 
-Real transfer statistics and elapsed seconds are written to the GitHub job summary. After upload, SSH verifies the SHA-256 of every published file, and HTTP verification checks every deployed URL, MIME type and exact file content. Authentication, transfer, checksum, and HTTP failures fail the job. No `deploy.ps1`, Nginx change, self-hosted runner, database, or application server is required.
+SCP copies the complete built website on every deployment. Rsync selection, browser-test inputs and external deployment scripts have been removed for simplicity. There are no server credentials in the repository.
 
 ## Commit and publish
 
@@ -73,19 +62,11 @@ Review the complete refactor first:
 
 ```powershell
 git diff --stat
-npm.cmd test
-npm.cmd run test:deploy
+npm.cmd run build
 git add -A
 git diff --cached --stat
 git commit -m "Generate static storefront from shared data and optimize deployment"
 git push origin main
 ```
 
-The push triggers production deployment. No commit or push is performed by the refactoring tools. For a manual deployment from a trusted Bash environment with the existing SSH identity and known-host entry, build and validate first, then export the values from the table above and run:
-
-```bash
-bash scripts/deploy.sh auto
-node scripts/verify-http.mjs "$SITE_URL"
-```
-
-See [the refactoring report](reports/refactoring.md), [measurements](reports/metrics.json), and [file changes](reports/file-changes.json) for results and limitations.
+The push triggers the `production` deployment. You can also use Actions > Obsidian Threads CI/CD > Run workflow. No commit, push or deployment is performed by the local build.

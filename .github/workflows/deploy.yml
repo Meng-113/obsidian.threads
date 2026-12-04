@@ -4,40 +4,22 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-    inputs:
-      transfer:
-        description: Transfer method (SCP remains available for the assignment)
-        type: choice
-        options: [auto, rsync, scp]
-        default: auto
-      browser_tests:
-        description: Run the full Chromium interaction and responsive suite
-        type: boolean
-        default: false
-
-permissions:
-  contents: read
-
-concurrency:
-  group: obsidian-threads-production
-  cancel-in-progress: false
 
 jobs:
   deploy:
-    name: Deploy to production server
-    environment:
-      name: production
-      url: ${{ steps.verify.outputs.site_url }}
+    environment: production
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        shell: bash
+    env:
+      SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+      KNOWN_HOSTS: ${{ secrets.KNOWN_HOSTS }}
+      SSH_PORT: ${{ vars.SSH_PORT }}
+      SSH_HOST: ${{ vars.SSH_HOST }}
+      SSH_USER: ${{ vars.SSH_USER }}
+      DEPLOY_PATH: ${{ vars.DEPLOY_PATH }}
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-        with:
-          persist-credentials: false
+        uses: actions/checkout@v4
 
       - name: List files in the repository
         run: ls -ls
@@ -45,59 +27,20 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v6
         with:
-          node-version: '24'
-          cache: npm
+          node-version: "24"
 
-      - name: Validate Website
-        run: |
-          set -euo pipefail
-          npm ci
-          npm test
-          node scripts/deploy-manifest.mjs
-          bash scripts/test-deploy.sh
-          for file in assets/js/*.js scripts/*.mjs; do node --check "$file"; done
-
-      - name: Test browser interactions
-        if: github.event_name == 'workflow_dispatch' && inputs.browser_tests
-        run: |
-          npx playwright install --with-deps chromium
-          npm run test:browser
+      - name: Build website
+        run: npm ci && npm run build
 
       - name: Deploy frontend to web server
-        env:
-          SSH_HOST: ${{ vars.SSH_HOST }}
-          SSH_PORT: ${{ vars.SSH_PORT }}
-          SSH_USER: ${{ vars.SSH_USER }}
-          DEPLOY_PATH: ${{ vars.DEPLOY_PATH }}
-          SITE_URL: ${{ vars.SITE_URL }}
-          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
-          KNOWN_HOSTS: ${{ secrets.KNOWN_HOSTS }}
-          TRANSFER_METHOD: ${{ inputs.transfer || 'auto' }}
         run: |
-          set -euo pipefail
-          : "${SITE_URL:?Missing production variable SITE_URL}"
-          node -e 'if (!["http:", "https:"].includes(new URL(process.env.SITE_URL).protocol)) throw new Error("SITE_URL must use HTTP or HTTPS.");'
-          : "${SSH_PRIVATE_KEY:?Missing SSH_PRIVATE_KEY}"
-          : "${KNOWN_HOSTS:?Missing KNOWN_HOSTS}"
-
-          umask 077
+          set -eu
           mkdir -p ~/.ssh
           chmod 700 ~/.ssh
-          trap 'rm -f -- ~/.ssh/id_rsa ~/.ssh/known_hosts' EXIT
-
-          printf '%s\n' "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/id_rsa
+          printf '%s\n' "$SSH_PRIVATE_KEY" | tr -d '\r' > private-key.pem
           printf '%s\n' "$KNOWN_HOSTS" | tr -d '\r' > ~/.ssh/known_hosts
-          chmod 600 ~/.ssh/id_rsa ~/.ssh/known_hosts
-          unset SSH_PRIVATE_KEY KNOWN_HOSTS
-          bash scripts/deploy.sh "$TRANSFER_METHOD"
-
-      - name: Verify Deployment
-        id: verify
-        env:
-          SITE_URL: ${{ vars.SITE_URL }}
-        run: |
-          set -euo pipefail
-          : "${SITE_URL:?Missing production variable SITE_URL}"
-          node scripts/verify-http.mjs "$SITE_URL"
-          printf 'site_url=%s\n' "$(node -p 'new URL(process.env.SITE_URL).href')" >> "$GITHUB_OUTPUT"
-          echo "CI/CD deployment successful."
+          chmod 600 private-key.pem ~/.ssh/known_hosts
+          trap 'rm -f private-key.pem ~/.ssh/known_hosts' EXIT
+          scp -r -P "$SSH_PORT" -i private-key.pem \
+            -o BatchMode=yes -o StrictHostKeyChecking=yes \
+            dist/site/* "$SSH_USER@$SSH_HOST:$DEPLOY_PATH/"
